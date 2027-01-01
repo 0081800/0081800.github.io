@@ -1,8 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" dir="auto" data-theme="auto">
 
-<head>
-	<meta name="generator" content="Hugo 0.160.1"><meta charset="utf-8">
+<head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
@@ -89,6 +88,7 @@
   ]
 }
 </script>
+	<meta name="generator" content="Hugo 0.169.0">
 </head>
 <body class="list" id="top">
     <header class="header">
@@ -652,7 +652,8 @@ struct Cacher&lt;T&gt; where T: Fn(u32) -&gt; u32 { calculation: T, value: Optio
   </header>
   <div class="entry-content">
     <p>Traits 定义行为在多个类型中共享。 可以定义默认行为在实现者中间共享。 可以用于定义参数的行为，同样可以定义返回值行为，当用 trait 限定返回值类型时，不能同时（if/else）返回多种实现了该 trait 的类型。 pub trait Summary { fn summarize(&amp;self) -&gt; String; } pub struct Article{ pub title: String, } impl Summary for Article { fn summarize(&amp;self) -&gt; String { format!(&#34;{}&#34;, self.title) } } pub fn notify(item: impl Summary) { println!(&#34;{}&#34;, item.summarize()); } // trait bound 语法糖版本 pub fn notify&lt;T: Summary&gt;(item: T) { println!(&#34;{}&#34;, item.summarize()); } 定义参数行为 通过 impl ： fn notify(item: impl TraitName) ，用于简单明了的场景，比如一个参数 通过 trait bound ： fn notify&lt;T: TraitName&gt; (item: T) ，用于更复杂的场景，比如多个参数用于减少代码 可以通过 &#43; 连接： fn notify(T: TraitName &#43; Display) (item: T)
-...</p>
+可以通过 where 子句
+fn some_function&lt;T: Display &#43; Clone, U: Clone &#43; Debug&gt;(t: T, u: U) -&gt; i32 { // vs fn some_function&lt;T, U&gt;(t: T, u: U) -&gt; i32 where T: Display &#43; Clone, U: Clone &#43; Debug { ...</p>
   </div>
   <footer class="entry-footer">
 
@@ -710,7 +711,7 @@ pub use 用于重新暴露可以访问的模块
 模块可以放在一个文件，也可以按照一定规则拆分到不同文件下
 使用同一个 use 清理嵌套的 use
 use std::cmp::Ordering; use std::io; use std::{cmp::Ordering, io}; use std::io; use std::io::Write; use std::{self, Write}; mod sound { pub mod instrument { pub mod woodwind { pub fn clarinet() { super::breathe_in(); } } fn breathe_in() { } } mod voice { } } fn main() { // 绝对路径以 crate 开始，crate 表示根 crate::sound::instrument::woodwind::clarinet(); // 相对路径 sound::instrument::woodwind::clarinet(); } 上面例子 sound 模块并非公开，但是由于 main 和 sound 定义在同一模块下，所以允许在 main 中引用 sound 。
-...</p>
+</p>
   </div>
   <footer class="entry-footer">
 
@@ -743,7 +744,8 @@ use std::cmp::Ordering; use std::io; use std::{cmp::Ordering, io}; use std::io; 
 enum IpAddrKind { V4, V6, } fn main() { route(IpAddrKind::V4); route(IpAddrkind::V6); } fn route(kind: IpAddrKind) { // ... } 枚举的每一个变体都可以直接包含数据，并且每一个变体可以包含不同的数据类型和不同的数量，甚至可以直接放结构体（也可以是匿名的）。
 struct Ipv4Addr { // --snip-- } enum IpAddr { V4(Ipv4Addr), V6(String), } let home = IpAddr::V4(127, 0, 0, 1); let loopback = IpAddr::V6(String::from(&#34;::1&#34;)); struct Message { Quit, Move{ x: i32, y: i32 }, // anonymous struct Write(String), ChangeColor(i32, i32, i32), // three i32 values } 枚举也可以通过 impl 实现方法
 impl Message { fn call(&amp;self) { match self { // ... } } } let m = Message::Write(String::from(&#34;hello&#34;)); m.call(); Option
-...</p>
+enum Option&lt;T&gt; { Some(T), None, } 由于 Option 很重要，所以已经在 prelude 包含，也就是说无需使用 Option:: 前缀就可以直接使用 Some 和 None
+let some_number = Some(5); let some_number: Option&lt;i32&gt; = Some(5); let some_number: Option&lt;i32&gt; = Option&lt;i32&gt;::Some(5); let some_number: Option&lt;i32&gt; = None; let some_number: Option&lt;i32&gt; = Option::None; </p>
   </div>
   <footer class="entry-footer">
 
@@ -1036,7 +1038,7 @@ public class LiskovSub { public static main(String[] args) { T o1 = new S(); T o
     </main>
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
+        <span>&copy; 2027 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
 
     
     

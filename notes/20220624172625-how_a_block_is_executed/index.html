@@ -18,7 +18,16 @@ How does StarcoinVM Validate Transactions?
 As a miner, it&rsquo;s responsible for executing block, it follows:
 
 
-Received some transactions from P2P network: EventHandler of PeerTransactionsMessage.">
+Received some transactions from P2P network: EventHandler of PeerTransactionsMessage.
+
+
+Import transactions into transactions pool as pending transactions: txpool::pool::queue::TransactionQueue::import
+During importing, it&rsquo;ll verify those transactions by calling verify_transaction.
+
+
+Retrieve pending transactions and put it into the a block prepare to execute.
+
+">
 <meta name="author" content="Gray King">
 <link rel="canonical" href="https://notes.0081800.xyz/notes/20220624172625-how_a_block_is_executed/">
 <link crossorigin="anonymous" href="/assets/css/stylesheet.cd9298b33628769aa1bc1acebbbfd7aa11ce81dfe03484d479e1907760249a1d.css" integrity="sha256-zZKYszYodpqhvBrOu7/XqhHOgd/gNITUeeGQd2Akmh0=" rel="preload stylesheet" as="style">
@@ -80,7 +89,10 @@ Received some transactions from P2P network: EventHandler of PeerTransactionsMes
   <meta property="og:title" content="How is a Block Executed">
   <meta property="og:description" content="tags: Starcoin Web3 StarTrek,Move When I start learning Move and looking at the stdlib starcoin-framework and starcoin-framework-commons. Then I realized there are must some magic during the block execution in runtime. To roll the world, the runtime should provide some built in types and call some function in the stdlib.
 How does StarcoinVM Validate Transactions? As a miner, it’s responsible for executing block, it follows:
-Received some transactions from P2P network: EventHandler of PeerTransactionsMessage.">
+Received some transactions from P2P network: EventHandler of PeerTransactionsMessage.
+Import transactions into transactions pool as pending transactions: txpool::pool::queue::TransactionQueue::import
+During importing, it’ll verify those transactions by calling verify_transaction.
+Retrieve pending transactions and put it into the a block prepare to execute.">
   <meta property="og:locale" content="zh_cn">
   <meta property="og:type" content="article">
     <meta property="article:section" content="notes">
@@ -91,7 +103,10 @@ Received some transactions from P2P network: EventHandler of PeerTransactionsMes
   <meta name="twitter:title" content="How is a Block Executed">
   <meta name="twitter:description" content="tags: Starcoin Web3 StarTrek,Move When I start learning Move and looking at the stdlib starcoin-framework and starcoin-framework-commons. Then I realized there are must some magic during the block execution in runtime. To roll the world, the runtime should provide some built in types and call some function in the stdlib.
 How does StarcoinVM Validate Transactions? As a miner, it’s responsible for executing block, it follows:
-Received some transactions from P2P network: EventHandler of PeerTransactionsMessage.">
+Received some transactions from P2P network: EventHandler of PeerTransactionsMessage.
+Import transactions into transactions pool as pending transactions: txpool::pool::queue::TransactionQueue::import
+During importing, it’ll verify those transactions by calling verify_transaction.
+Retrieve pending transactions and put it into the a block prepare to execute.">
 
 
 <script type="application/ld+json">
@@ -120,7 +135,7 @@ Received some transactions from P2P network: EventHandler of PeerTransactionsMes
   "@type": "BlogPosting",
   "headline": "How is a Block Executed",
   "name": "How is a Block Executed",
-  "description": " tags: Starcoin Web3 StarTrek,Move When I start learning Move and looking at the stdlib starcoin-framework and starcoin-framework-commons. Then I realized there are must some magic during the block execution in runtime. To roll the world, the runtime should provide some built in types and call some function in the stdlib.\nHow does StarcoinVM Validate Transactions? As a miner, it\u0026rsquo;s responsible for executing block, it follows:\nReceived some transactions from P2P network: EventHandler of PeerTransactionsMessage.\n",
+  "description": " tags: Starcoin Web3 StarTrek,Move When I start learning Move and looking at the stdlib starcoin-framework and starcoin-framework-commons. Then I realized there are must some magic during the block execution in runtime. To roll the world, the runtime should provide some built in types and call some function in the stdlib.\nHow does StarcoinVM Validate Transactions? As a miner, it\u0026rsquo;s responsible for executing block, it follows:\nReceived some transactions from P2P network: EventHandler of PeerTransactionsMessage.\nImport transactions into transactions pool as pending transactions: txpool::pool::queue::TransactionQueue::import\nDuring importing, it\u0026rsquo;ll verify those transactions by calling verify_transaction.\nRetrieve pending transactions and put it into the a block prepare to execute.\n",
   "keywords": [
     
   ],
@@ -2169,7 +2184,7 @@ When it has been done, the block is ready to append to the chain, which means al
     </main>
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
+        <span>&copy; 2027 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
 
     
     

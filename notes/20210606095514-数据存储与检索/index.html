@@ -13,40 +13,40 @@
 面向页的存储引擎：B-trees
 对比 LSM-Tree 和 B-trees
 
-  
-      
-          项目
-          LSM-Tree
-          B-trees
-          备注
-      
-  
-  
-      
-          性能
-          写入更快，吞吐更高
-          读取更快
-          具体场景上需要进行基准测试
-      
-      
-          存储
-          可变大小的段，通常 nMB
-          固定大小的页，传统 4KB
-          
-      
-      
-          写入
-          追加，写入更多不利于 SSD
-          新的数据覆盖磁盘上旧的页
-          
-      
-      
-          并发控制
-          后台合并进行原子替换
-          锁存器
-          
-      
-  
+	
+			
+					项目
+					LSM-Tree
+					B-trees
+					备注
+			
+	
+	
+			
+					性能
+					写入更快，吞吐更高
+					读取更快
+					具体场景上需要进行基准测试
+			
+			
+					存储
+					可变大小的段，通常 nMB
+					固定大小的页，传统 4KB
+					
+			
+			
+					写入
+					追加，写入更多不利于 SSD
+					新的数据覆盖磁盘上旧的页
+					
+			
+			
+					并发控制
+					后台合并进行原子替换
+					锁存器
+					
+			
+	
 
 其他索引结构
 
@@ -69,40 +69,40 @@
 分析处理：OLAP
 对比
 
-  
-      
-          属性
-          OLTP
-          OLAP
-      
-  
-  
-      
-          主要读属性
-          基于键，每次查询返回少量记录
-          对于大量记录进行汇总
-      
-      
-          主要写属性
-          随机访问，低延迟写入用户的输入
-          批量导入（ETL）或事件流
-      
-      
-          典型使用场景
-          终端用户，通过网络应用程序
-          内部分析师，为决策提供支持
-      
-      
-          数据表征
-          最新的数据状态（当前时间点）
-          随着事件而变化的所有事件历史
-      
-      
-          数据规模
-          GB 到 TB
-          TB 到 PB
-      
-  
+	
+			
+					属性
+					OLTP
+					OLAP
+			
+	
+	
+			
+					主要读属性
+					基于键，每次查询返回少量记录
+					对于大量记录进行汇总
+			
+			
+					主要写属性
+					随机访问，低延迟写入用户的输入
+					批量导入（ETL）或事件流
+			
+			
+					典型使用场景
+					终端用户，通过网络应用程序
+					内部分析师，为决策提供支持
+			
+			
+					数据表征
+					最新的数据状态（当前时间点）
+					随着事件而变化的所有事件历史
+			
+			
+					数据规模
+					GB 到 TB
+					TB 到 PB
+			
+	
 
 数据仓库
 星型与雪花型分析模式
@@ -374,40 +374,40 @@
 <h4 id="面向页的存储引擎-b-trees--20210606143901-b-trees-dot-md">面向页的存储引擎：<a href="/notes/20210606143901-b_trees/">B-trees</a><a hidden class="anchor" aria-hidden="true" href="#面向页的存储引擎-b-trees--20210606143901-b-trees-dot-md">#</a></h4>
 <h4 id="对比-lsm-tree--20210606100317-lsm-tree-dot-md--和-b-trees--20210606143901-b-trees-dot-md">对比 <a href="/notes/20210606100317-lsm_tree/">LSM-Tree</a> 和 <a href="/notes/20210606143901-b_trees/">B-trees</a><a hidden class="anchor" aria-hidden="true" href="#对比-lsm-tree--20210606100317-lsm-tree-dot-md--和-b-trees--20210606143901-b-trees-dot-md">#</a></h4>
 <table>
-  <thead>
-      <tr>
-          <th>项目</th>
-          <th>LSM-Tree</th>
-          <th>B-trees</th>
-          <th>备注</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>性能</td>
-          <td>写入更快，吞吐更高</td>
-          <td>读取更快</td>
-          <td>具体场景上需要进行基准测试</td>
-      </tr>
-      <tr>
-          <td>存储</td>
-          <td>可变大小的段，通常 nMB</td>
-          <td>固定大小的页，传统 4KB</td>
-          <td></td>
-      </tr>
-      <tr>
-          <td>写入</td>
-          <td>追加，写入更多不利于 SSD</td>
-          <td>新的数据覆盖磁盘上旧的页</td>
-          <td></td>
-      </tr>
-      <tr>
-          <td>并发控制</td>
-          <td>后台合并进行原子替换</td>
-          <td>锁存器</td>
-          <td></td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th>项目</th>
+					<th>LSM-Tree</th>
+					<th>B-trees</th>
+					<th>备注</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>性能</td>
+					<td>写入更快，吞吐更高</td>
+					<td>读取更快</td>
+					<td>具体场景上需要进行基准测试</td>
+			</tr>
+			<tr>
+					<td>存储</td>
+					<td>可变大小的段，通常 nMB</td>
+					<td>固定大小的页，传统 4KB</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td>写入</td>
+					<td>追加，写入更多不利于 SSD</td>
+					<td>新的数据覆盖磁盘上旧的页</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td>并发控制</td>
+					<td>后台合并进行原子替换</td>
+					<td>锁存器</td>
+					<td></td>
+			</tr>
+	</tbody>
 </table>
 <h3 id="其他索引结构">其他索引结构<a hidden class="anchor" aria-hidden="true" href="#其他索引结构">#</a></h3>
 <ul>
@@ -430,40 +430,40 @@
 <h3 id="分析处理-olap--20210610214521-olap-dot-md">分析处理：<a href="/notes/20210610214521-olap/">OLAP</a><a hidden class="anchor" aria-hidden="true" href="#分析处理-olap--20210610214521-olap-dot-md">#</a></h3>
 <h3 id="对比">对比<a hidden class="anchor" aria-hidden="true" href="#对比">#</a></h3>
 <table>
-  <thead>
-      <tr>
-          <th>属性</th>
-          <th>OLTP</th>
-          <th>OLAP</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>主要读属性</td>
-          <td>基于键，每次查询返回少量记录</td>
-          <td>对于大量记录进行汇总</td>
-      </tr>
-      <tr>
-          <td>主要写属性</td>
-          <td>随机访问，低延迟写入用户的输入</td>
-          <td>批量导入（ETL）或事件流</td>
-      </tr>
-      <tr>
-          <td>典型使用场景</td>
-          <td>终端用户，通过网络应用程序</td>
-          <td>内部分析师，为决策提供支持</td>
-      </tr>
-      <tr>
-          <td>数据表征</td>
-          <td>最新的数据状态（当前时间点）</td>
-          <td>随着事件而变化的所有事件历史</td>
-      </tr>
-      <tr>
-          <td>数据规模</td>
-          <td>GB 到 TB</td>
-          <td>TB 到 PB</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th>属性</th>
+					<th>OLTP</th>
+					<th>OLAP</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>主要读属性</td>
+					<td>基于键，每次查询返回少量记录</td>
+					<td>对于大量记录进行汇总</td>
+			</tr>
+			<tr>
+					<td>主要写属性</td>
+					<td>随机访问，低延迟写入用户的输入</td>
+					<td>批量导入（ETL）或事件流</td>
+			</tr>
+			<tr>
+					<td>典型使用场景</td>
+					<td>终端用户，通过网络应用程序</td>
+					<td>内部分析师，为决策提供支持</td>
+			</tr>
+			<tr>
+					<td>数据表征</td>
+					<td>最新的数据状态（当前时间点）</td>
+					<td>随着事件而变化的所有事件历史</td>
+			</tr>
+			<tr>
+					<td>数据规模</td>
+					<td>GB 到 TB</td>
+					<td>TB 到 PB</td>
+			</tr>
+	</tbody>
 </table>
 <h3 id="数据仓库">数据仓库<a hidden class="anchor" aria-hidden="true" href="#数据仓库">#</a></h3>
 <h3 id="星型与雪花型分析模式">星型与雪花型分析模式<a hidden class="anchor" aria-hidden="true" href="#星型与雪花型分析模式">#</a></h3>
@@ -2235,7 +2235,7 @@
     </main>
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
+        <span>&copy; 2027 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
 
     
     

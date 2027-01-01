@@ -147,7 +147,7 @@ layouts/partials/backlinks.html
   "keywords": [
     
   ],
-  "articleBody": " tags: org-roam, Org Mode source: https://seds.nl/notes/org%5Froam%5Fexport%5Fbacklinks%5Fon%5Fhugo/ https://seds.nl/notes/export%5Forg%5Froam%5Fbacklinks%5Fwith%5Fgohugo/ 利用 hugo 的 partial template layouts/partials/backlinks.html\n{{ $re := $.File.BaseFileName }} {{ $backlinks := slice }} {{ range .Site.AllPages }} {{ if and (findRE $re .RawContent) (not (eq $re .File.BaseFileName)) }} {{ $backlinks = $backlinks | append . }} {{ end }} {{ end }} \u003chr\u003e {{ if gt (len $backlinks) 0 }} \u003cdiv class=\"bl-section\"\u003e \u003ch4\u003eLinks to this note\u003c/h4\u003e \u003cdiv class=\"backlinks\"\u003e \u003cul\u003e {{ range $backlinks }} \u003cli\u003e\u003ca href=\"{{ .RelPermalink }}\"\u003e{{ .Title }}\u003c/a\u003e\u003c/li\u003e {{ end }} \u003c/ul\u003e \u003c/div\u003e \u003c/div\u003e {{ else }} \u003cdiv class=\"bl-section\"\u003e \u003ch4\u003eNo notes link to this note\u003c/h4\u003e \u003c/div\u003e {{ end }} 然后插入到的 single.html 就行\n{{ partial \"backlinks.html\" . }} hugo-theme-terminal 放在项目的 layouts/partials/comments.html 中避免污染模版。\n",
+  "articleBody": " tags: org-roam, Org Mode source: https://seds.nl/notes/org%5Froam%5Fexport%5Fbacklinks%5Fon%5Fhugo/ https://seds.nl/notes/export%5Forg%5Froam%5Fbacklinks%5Fwith%5Fgohugo/ 利用 hugo 的 partial template layouts/partials/backlinks.html\n{{ $re := $.File.BaseFileName }} {{ $backlinks := slice }} {{ range .Site.AllPages }} {{ if and (findRE $re .RawContent) (not (eq $re .File.BaseFileName)) }} {{ $backlinks = $backlinks | append . }} {{ end }} {{ end }} \u003chr\u003e {{ if gt (len $backlinks) 0 }} \u003cdiv class=\"bl-section\"\u003e \u003ch4\u003eLinks to this noteh4\u003e \u003cdiv class=\"backlinks\"\u003e \u003cul\u003e {{ range $backlinks }} \u003cli\u003e\u003ca href=\"{{ .RelPermalink }}\"\u003e{{ .Title }}a\u003eli\u003e {{ end }} ul\u003e div\u003e div\u003e {{ else }} \u003cdiv class=\"bl-section\"\u003e \u003ch4\u003eNo notes link to this noteh4\u003e div\u003e {{ end }} 然后插入到的 single.html 就行\n{{ partial \"backlinks.html\" . }} hugo-theme-terminal 放在项目的 layouts/partials/comments.html 中避免污染模版。\n",
   "wordCount" : "112",
   "inLanguage": "en",
   "datePublished": "2021-12-31T14:26:00+08:00",
@@ -2042,7 +2042,7 @@ layouts/partials/backlinks.html
     </main>
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
+        <span>&copy; 2027 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
 
     
     

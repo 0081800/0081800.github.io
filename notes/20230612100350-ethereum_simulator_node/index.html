@@ -21,7 +21,26 @@ How to limit or identify transactions that need to simulate?
 Only execute the transactions from local txpool.
 
 
-Where to execute the transction previously?">
+Where to execute the transction previously?
+
+Add a new RPC method to simuluate and then send the transaction(e.g. eth_simuluateAndSendTransaction / eth_simuluateAndSendRawTransaction).
+Execute the transaction before we put the transaction into the txpool
+
+
+
+How to drop that transction from txpool?
+
+Don&rsquo;t put it into the txpool if the transaction is failed.
+
+
+
+Do transaction need to be signed?
+
+
+How to trace the changes during executing transaction?
+Query StateDB via two different state root.
+
+">
 <meta name="author" content="Gray King">
 <link rel="canonical" href="https://notes.0081800.xyz/notes/20230612100350-ethereum_simulator_node/">
 <link crossorigin="anonymous" href="/assets/css/stylesheet.cd9298b33628769aa1bc1acebbbfd7aa11ce81dfe03484d479e1907760249a1d.css" integrity="sha256-zZKYszYodpqhvBrOu7/XqhHOgd/gNITUeeGQd2Akmh0=" rel="preload stylesheet" as="style">
@@ -86,7 +105,10 @@ Relay To identify our transactions that need to simulate, if it’s failed then 
 Things need to consider:
 How to limit or identify transactions that need to simulate?
 Only execute the transactions from local txpool.
-Where to execute the transction previously?">
+Where to execute the transction previously?
+Add a new RPC method to simuluate and then send the transaction(e.g. eth_simuluateAndSendTransaction / eth_simuluateAndSendRawTransaction). Execute the transaction before we put the transaction into the txpool How to drop that transction from txpool?
+Don’t put it into the txpool if the transaction is failed. Do transaction need to be signed?
+How to trace the changes during executing transaction? Query StateDB via two different state root.">
   <meta property="og:locale" content="zh_cn">
   <meta property="og:type" content="article">
     <meta property="article:section" content="notes">
@@ -100,7 +122,10 @@ Relay To identify our transactions that need to simulate, if it’s failed then 
 Things need to consider:
 How to limit or identify transactions that need to simulate?
 Only execute the transactions from local txpool.
-Where to execute the transction previously?">
+Where to execute the transction previously?
+Add a new RPC method to simuluate and then send the transaction(e.g. eth_simuluateAndSendTransaction / eth_simuluateAndSendRawTransaction). Execute the transaction before we put the transaction into the txpool How to drop that transction from txpool?
+Don’t put it into the txpool if the transaction is failed. Do transaction need to be signed?
+How to trace the changes during executing transaction? Query StateDB via two different state root.">
 
 
 <script type="application/ld+json">
@@ -129,7 +154,7 @@ Where to execute the transction previously?">
   "@type": "BlogPosting",
   "headline": "Ethereum Simulator Node",
   "name": "Ethereum Simulator Node",
-  "description": " tags: Ethereum Simulator Only use the data of the mainnet to simulate transaction, and DONOT commit the final transaction to the mainnet.\nRelay To identify our transactions that need to simulate, if it\u0026rsquo;s failed then drop that tx, otherwise commit the final transaction to the mainnet.\nThings need to consider:\nHow to limit or identify transactions that need to simulate?\nOnly execute the transactions from local txpool.\nWhere to execute the transction previously?\n",
+  "description": " tags: Ethereum Simulator Only use the data of the mainnet to simulate transaction, and DONOT commit the final transaction to the mainnet.\nRelay To identify our transactions that need to simulate, if it\u0026rsquo;s failed then drop that tx, otherwise commit the final transaction to the mainnet.\nThings need to consider:\nHow to limit or identify transactions that need to simulate?\nOnly execute the transactions from local txpool.\nWhere to execute the transction previously?\nAdd a new RPC method to simuluate and then send the transaction(e.g. eth_simuluateAndSendTransaction / eth_simuluateAndSendRawTransaction). Execute the transaction before we put the transaction into the txpool How to drop that transction from txpool?\nDon\u0026rsquo;t put it into the txpool if the transaction is failed. Do transaction need to be signed?\nHow to trace the changes during executing transaction? Query StateDB via two different state root.\n",
   "keywords": [
     
   ],
@@ -2100,7 +2125,7 @@ func (b *EthAPIBackend) SendTx(ctx context.Context, signedTx *types.Transaction)
     </main>
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
+        <span>&copy; 2027 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
 
     
     

@@ -186,7 +186,7 @@ fn main() { let x = 5; let y = &amp;x; assert_eq!(5, x); assert_eq!(5, *y); // m
   "keywords": [
     
   ],
-  "articleBody": "智能指针 表现的像一个指针，拥有数据并允许在对数据进行维护。\n通常通过 struct 实现并实现两个特性 Deref 和 Drop\nDeref 允许智能指针实例行为像一个引用，让代码可以同时处理引用和智能指针 Drop 允许自定义智能指针超出作用域的行为。 标准库常见的智能指针\nBox 用于在堆分配值 Rc 引用计数类型，允许多个拥有者 Ref 和 RefMut 和通过 RefCell 访问，运行时取代编译期强制检查借用规则 Box 场景：\n编译期未知大小的类型（递归类型（自己包含自己类型的类型，如链表）编译期无法确定大小）\n// 递归类型 enum List { Cons(i32, Box\u003cList\u003e), Nil, } fn main() { let b = Box::new(5); println!(\"b = {}\", b); let list = Cons(1, Box::new(Cons(2, Box::new(Cons(3, Box::new(Nil)))))); } 避免大量数据转移所有权时发生拷贝\n拥有一个实现特定特性的值（不关心具体类型）的所有权\nDeref 用于自定义解引用操作符（ * ） 的行为，智能指针通过实现该特性来模拟普通引用的行为。\n对比\nfn main() { let x = 5; let y = \u0026x; assert_eq!(5, x); assert_eq!(5, *y); // must dereference } 和\nfn main() { let x = 5; let y = Box::new(x); assert_eq!(5, x); assert_eq!(5, *y); } Box 的实现大体如下\nuse std::ops::Deref; struct MyBox\u003cT\u003e(T); impl\u003cT\u003e Deref for MyBox\u003cT\u003e { type Target = T; fn new(x: T) -\u003e MyBox\u003cT\u003e { MyBox(x) } fn deref(\u0026self) -\u003e \u0026T { \u0026self.0 } } deref 让编译器知道如何通过 \u0026 获取一个引用，然后就可以正确的解引用，实际展开的代码如下：\n*(y.deref()) 这样做的原因是如果 deref 不返回引用而是返回值，那么就会发生所有权转移，这是智能指针所不允许的。\n如果一个类型实现了 Deref ，当传递给函数或方法的类型不满足时，编译器会自动进行隐式转换（可能时多次）以满足需求。 还有 DerefMut 处理可变解引用。\n当 T: Deref",
+  "articleBody": "智能指针 表现的像一个指针，拥有数据并允许在对数据进行维护。\n通常通过 struct 实现并实现两个特性 Deref 和 Drop\nDeref 允许智能指针实例行为像一个引用，让代码可以同时处理引用和智能指针 Drop 允许自定义智能指针超出作用域的行为。 标准库常见的智能指针\nBox 用于在堆分配值 Rc 引用计数类型，允许多个拥有者 Ref 和 RefMut 和通过 RefCell 访问，运行时取代编译期强制检查借用规则 Box 场景：\n编译期未知大小的类型（递归类型（自己包含自己类型的类型，如链表）编译期无法确定大小）\n// 递归类型 enum List { Cons(i32, Box\u003cList\u003e), Nil, } fn main() { let b = Box::new(5); println!(\"b = {}\", b); let list = Cons(1, Box::new(Cons(2, Box::new(Cons(3, Box::new(Nil)))))); } 避免大量数据转移所有权时发生拷贝\n拥有一个实现特定特性的值（不关心具体类型）的所有权\nDeref 用于自定义解引用操作符（ * ） 的行为，智能指针通过实现该特性来模拟普通引用的行为。\n对比\nfn main() { let x = 5; let y = \u0026x; assert_eq!(5, x); assert_eq!(5, *y); // must dereference } 和\nfn main() { let x = 5; let y = Box::new(x); assert_eq!(5, x); assert_eq!(5, *y); } Box 的实现大体如下\nuse std::ops::Deref; struct MyBox\u003cT\u003e(T); impl\u003cT\u003e Deref for MyBox\u003cT\u003e { type Target = T; fn new(x: T) -\u003e MyBox\u003cT\u003e { MyBox(x) } fn deref(\u0026self) -\u003e \u0026T { \u0026self.0 } } deref 让编译器知道如何通过 \u0026 获取一个引用，然后就可以正确的解引用，实际展开的代码如下：\n*(y.deref()) 这样做的原因是如果 deref 不返回引用而是返回值，那么就会发生所有权转移，这是智能指针所不允许的。\n如果一个类型实现了 Deref ，当传递给函数或方法的类型不满足时，编译器会自动进行隐式转换（可能时多次）以满足需求。 还有 DerefMut 处理可变解引用。\n当 T: Deref 时，从 \u0026T 变为 \u0026U 当 T: DerefMut 时，从 \u0026mut T 变为 \u0026mut U 当 T: Deref 时，从 \u0026mut T 变为 \u0026U ",
   "wordCount" : "167",
   "inLanguage": "en",
   "datePublished": "2020-06-29T18:05:00+08:00",
@@ -2179,7 +2179,7 @@ fn do(f: fn(i32) -&gt; i32, arg: i32) -&gt; i32 { f(arg) &#43; f(arg) } </p>
     </main>
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
+        <span>&copy; 2027 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
 
     
     

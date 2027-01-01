@@ -20,7 +20,12 @@ Of course, we can use systemctl to list the units that dependant on a specific u
 systemctl list-dependencies graphical.target
 
 
-services Processes that are controlled by systemd.">
+services Processes that are controlled by systemd.
+
+
+sockets Enables to open a socket without running a service, and only start the service onece there is traffic on the socket.
+
+">
 <meta name="author" content="Gray King">
 <link rel="canonical" href="https://notes.0081800.xyz/notes/20240218123608-systemd_by_example/">
 <link crossorigin="anonymous" href="/assets/css/stylesheet.cd9298b33628769aa1bc1acebbbfd7aa11ce81dfe03484d479e1907760249a1d.css" integrity="sha256-zZKYszYodpqhvBrOu7/XqhHOgd/gNITUeeGQd2Akmh0=" rel="preload stylesheet" as="style">
@@ -83,7 +88,8 @@ services Processes that are controlled by systemd.">
   <meta property="og:description" content="tags: Linux, Systemd source: “Systemd by Example - Part 1: Minimization - Sebastian Jambor’s Blog.” Accessed February 18, 2024. https://seb.jambor.dev/posts/systemd-by-example-part-1-minimization/. systemd unit types There are 11 different unit types, the most common 3 of them:
 targets: activated by different system state, it’s useful as a dependency, e.g. sleep.target:do something when system is going to sleep.
 Of course, we can use systemctl to list the units that dependant on a specific unit.
-systemctl list-dependencies graphical.target services Processes that are controlled by systemd.">
+systemctl list-dependencies graphical.target services Processes that are controlled by systemd.
+sockets Enables to open a socket without running a service, and only start the service onece there is traffic on the socket.">
   <meta property="og:locale" content="zh_cn">
   <meta property="og:type" content="article">
     <meta property="article:section" content="notes">
@@ -95,7 +101,8 @@ systemctl list-dependencies graphical.target services Processes that are control
   <meta name="twitter:description" content="tags: Linux, Systemd source: “Systemd by Example - Part 1: Minimization - Sebastian Jambor’s Blog.” Accessed February 18, 2024. https://seb.jambor.dev/posts/systemd-by-example-part-1-minimization/. systemd unit types There are 11 different unit types, the most common 3 of them:
 targets: activated by different system state, it’s useful as a dependency, e.g. sleep.target:do something when system is going to sleep.
 Of course, we can use systemctl to list the units that dependant on a specific unit.
-systemctl list-dependencies graphical.target services Processes that are controlled by systemd.">
+systemctl list-dependencies graphical.target services Processes that are controlled by systemd.
+sockets Enables to open a socket without running a service, and only start the service onece there is traffic on the socket.">
 
 
 <script type="application/ld+json">
@@ -124,7 +131,7 @@ systemctl list-dependencies graphical.target services Processes that are control
   "@type": "BlogPosting",
   "headline": "systemd by example",
   "name": "systemd by example",
-  "description": " tags: Linux, Systemd source: “Systemd by Example - Part 1: Minimization - Sebastian Jambor’s Blog.” Accessed February 18, 2024. https://seb.jambor.dev/posts/systemd-by-example-part-1-minimization/. systemd unit types There are 11 different unit types, the most common 3 of them:\ntargets: activated by different system state, it\u0026rsquo;s useful as a dependency, e.g. sleep.target:do something when system is going to sleep.\nOf course, we can use systemctl to list the units that dependant on a specific unit.\nsystemctl list-dependencies graphical.target services Processes that are controlled by systemd.\n",
+  "description": " tags: Linux, Systemd source: “Systemd by Example - Part 1: Minimization - Sebastian Jambor’s Blog.” Accessed February 18, 2024. https://seb.jambor.dev/posts/systemd-by-example-part-1-minimization/. systemd unit types There are 11 different unit types, the most common 3 of them:\ntargets: activated by different system state, it\u0026rsquo;s useful as a dependency, e.g. sleep.target:do something when system is going to sleep.\nOf course, we can use systemctl to list the units that dependant on a specific unit.\nsystemctl list-dependencies graphical.target services Processes that are controlled by systemd.\nsockets Enables to open a socket without running a service, and only start the service onece there is traffic on the socket.\n",
   "keywords": [
     
   ],
@@ -2000,7 +2007,7 @@ systemctl list-dependencies graphical.target services Processes that are control
     </main>
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
+        <span>&copy; 2027 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
 
     
     

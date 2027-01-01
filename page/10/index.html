@@ -1,8 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" dir="auto" data-theme="auto">
 
-<head>
-	<meta name="generator" content="Hugo 0.160.1"><meta charset="utf-8">
+<head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
@@ -89,6 +88,7 @@
   ]
 }
 </script>
+	<meta name="generator" content="Hugo 0.169.0">
 </head>
 <body class="list" id="top">
     <header class="header">
@@ -171,6 +171,8 @@ Related:
 “Show HN: I passed up an opportunity to make $200K from my microstartup” (2020): https://twitter.com/1HaKr/status/1301142901510995969
 “Show HN: My Indie Hacker goal - Earn $100 a day to keep your desk job away” (2020): https://news.ycombinator.com/item?id=24304674
 “Show HN: I made $9000 posting on Hacker News about my microstartup” (2020): https://news.ycombinator.com/submitted?id=1hakr
+And so on: https://news.ycombinator.com/submitted?id=1hakr
+To answer the question “how do you advertise your products?”, clearly it is to spam Hacker News until you get lucky.
 ...</p>
   </div>
   <footer class="entry-footer">
@@ -319,6 +321,8 @@ Checkpoint coordinator (part of the job manager) instructs a task manager to beg
 Insert numbered checkpoint barriers into their streams of all the sources record their offsets.
 checkpoint barriers flow through the job graph, indicating the part of the stream before and after each checkpoint.
 Checkpoint n will contain the state of each operator that resulted from having consumed every event before checkpoint barrier n, and none of the events after it.
+As each operator in the job graph receives one of these barriers, it records its state.
+Operators with two input streams (such as a CoProcessFunction) perform barrier alignment so that the snapshot will reflect the state resulting from consuming events from both input streams up to (but not past) both barriers.
 ...</p>
   </div>
   <footer class="entry-footer">
@@ -385,7 +389,7 @@ Overhead Accesses and updates involve serialization and deserialization.
 Java heap-based state backend Keeps its working state in memory, on the Java heap.
 Risk Large amount state will cause OOM.
 Conclusion Both of these state backends are able to do asynchronous snapshotting, meaning that they can take a snapshot without impeding the ongoing stream processing.
-...</p>
+</p>
   </div>
   <footer class="entry-footer">
 
@@ -459,7 +463,7 @@ How the stateful streaming processing works on a distributed cluster? The set of
   </header>
   <div class="entry-content">
     <p> tags: Flink Parallel Dataflows Redistributing streams (as between map() and keyBy/window above, as well as between keyBy/window and Sink) change the partitioning of streams. Each operator subtask sends data to different target subtasks, depending on the selected transformation. Examples are keyBy() (which re-partitions by hashing the key), broadcast(), or rebalance() (which re-partitions randomly). In a redistributing exchange the ordering among the elements is only preserved within each pair of sending and receiving subtasks (for example, subtask[1] of map() and subtask[2] of keyBy/window). So, for example, the redistribution between the keyBy/window and the Sink operators shown above introduces non-determinism regarding the order in which the aggregated results for different keys arrive at the Sink.
-...</p>
+</p>
   </div>
   <footer class="entry-footer">
 
@@ -638,7 +642,14 @@ The beacon chain receives state information from shards and makes it available f
     <p> tags: Ethereum,Proof-of-stake source: https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/#how-does-pos-work When you submit a transaction on a shard, a validator will be responsible for adding your transaction to a shard block. Validators are algorithmically chosen by Ethereum: The Beacon Chain to propose new blocks.
 Attestation
 If a validator isn’t chosen to propose a new shard block, they’ll have to attest to another validator’s proposal and confirm that everything looks as it should. It’s the attestation that is recorded in the beacon chain rather than the transaction itself.
-...</p>
+At least 128 validators are required to attest to each shard block – this is known as a “committee.” The committee has a time-frame in which to propose and validate a shard block. This is known as a “slot.” Only one valid block is created per slot, and there are 32 slots in an “epoch.” After each epoch, the committee is disbanded and reformed with different, random participants. This helps keep shards safe from committees of bad actors.
+Crosslinks
+Once a new shard block proposal has enough attestations, a “crosslink” is created which confirms the inclusion of the block and your transaction in the beacon chain.
+Once there’s a crosslink, the validator who proposed the block gets their reward.
+Finality
+In distributed networks, a transaction has “finality” when it’s part of a block that can’t change.
+To do this in proof-of-stake, Casper, a finality protocol, gets validators to agree on the state of a block at certain checkpoints. So long as 2/3 of the validators agree, the block is finalised. Validators will lose their entire stake if they try and revert this later on via a 51% attack.
+</p>
   </div>
   <footer class="entry-footer">
 
@@ -685,7 +696,8 @@ If a validator isn’t chosen to propose a new shard block, they’ll have to at
 Users stake money(ETH) to become a validator.
 Validators are chosen at random to create blocks and are responsible for checking and confirming blocks they don’t create.
 user’s stake is also used as a way to incentivise good validator behavior. For example, a user can lose a portion of their stake for things like going offline (failing to validate) or their entire stake for deliberate collusion.
-...</p>
+If you attest to malicious blocks, you lose your stake.
+</p>
   </div>
   <footer class="entry-footer">
 
@@ -904,7 +916,7 @@ With a hash function, let’s say SHA-1. For example, to do PoW, we need to gene
     </main>
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
+        <span>&copy; 2027 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
 
     
     

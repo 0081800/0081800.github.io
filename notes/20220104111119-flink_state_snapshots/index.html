@@ -2013,6 +2013,8 @@ Checkpoint coordinator (part of the job manager) instructs a task manager to beg
 Insert numbered checkpoint barriers into their streams of all the sources record their offsets.
 checkpoint barriers flow through the job graph, indicating the part of the stream before and after each checkpoint.
 Checkpoint n will contain the state of each operator that resulted from having consumed every event before checkpoint barrier n, and none of the events after it.
+As each operator in the job graph receives one of these barriers, it records its state.
+Operators with two input streams (such as a CoProcessFunction) perform barrier alignment so that the snapshot will reflect the state resulting from consuming events from both input streams up to (but not past) both barriers.
 ...</p>
             </div>
             <footer class="entry-footer">
@@ -2079,7 +2081,7 @@ Overhead Accesses and updates involve serialization and deserialization.
 Java heap-based state backend Keeps its working state in memory, on the Java heap.
 Risk Large amount state will cause OOM.
 Conclusion Both of these state backends are able to do asynchronous snapshotting, meaning that they can take a snapshot without impeding the ongoing stream processing.
-...</p>
+</p>
             </div>
             <footer class="entry-footer">
 
@@ -2124,7 +2126,7 @@ Conclusion Both of these state backends are able to do asynchronous snapshotting
     </main>
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
+        <span>&copy; 2027 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
 
     
     

@@ -59,7 +59,8 @@
 ❌ Have a low bar for what good looks like
 ❌ Don’t care about quality or NFR
 ❌ Have difficulty understanding an S-curve
-✅ Are honest: AI genuinely writes better code than them&lt;/p&gt;</description>
+✅ Are honest: AI genuinely writes better code than them&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>The Problem is not the AI Code, but Nobody Knows Anything Anymore</title>
@@ -1620,7 +1621,12 @@ Referer: https://app.turbos.finance/
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;systemctl list-dependencies graphical.target
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;code&gt;services&lt;/code&gt; Processes that are controlled by systemd.&lt;/p&gt;</description>
+&lt;p&gt;&lt;code&gt;services&lt;/code&gt; Processes that are controlled by systemd.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;sockets&lt;/code&gt; Enables to open a socket without running a service, and only start the service onece there is traffic on the socket.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Use Podman to Run Systemd in a Container</title>
@@ -2039,7 +2045,17 @@ Content-Type: application/json
 &lt;/ol&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;Bridge the industry and the academic field.&lt;/p&gt;</description>
+&lt;p&gt;Bridge the industry and the academic field.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;There is a gap between the industry and the acamedic field.&lt;/li&gt;
+&lt;li&gt;Anyone who can decrease the gap between them is the best enginer in technical field.&lt;/li&gt;
+&lt;li&gt;One of the way to decrease the gap between them is reading academic papers, and then apply them to the industry trend.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Learn new topics.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Solana Off-Chain Message Signing</title>
@@ -2186,7 +2202,26 @@ Those two corresponding implementations are defined at &lt;code&gt;internal/etha
 &lt;p&gt;Only execute the transactions from local txpool.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;Where to execute the transction previously?&lt;/p&gt;</description>
+&lt;p&gt;Where to execute the transction previously?&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Add a new RPC method to simuluate and then send the transaction(e.g. &lt;code&gt;eth_simuluateAndSendTransaction&lt;/code&gt; / &lt;code&gt;eth_simuluateAndSendRawTransaction&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Execute the transaction before we put the transaction into the &lt;code&gt;txpool&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;How to drop that transction from txpool?&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Don&amp;rsquo;t put it into the txpool if the transaction is failed.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Do transaction need to be signed?&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;How to trace the changes during executing transaction?
+Query StateDB via two different state root.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
     </item>
     <item>
       <title>How to Write a Technical Article</title>
@@ -2405,7 +2440,14 @@ take 15 minutes every day is still powerful: 「日拱一卒，功不唐捐」.&
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;code&gt;utils.signedMessage.generateSignedMessage&lt;/code&gt;&lt;sup id=&#34;fnref:5&#34;&gt;&lt;a href=&#34;#fn:5&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;5&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;code&gt;utils.signedMessage.generateSignedMessage&lt;/code&gt;&lt;sup id=&#34;fnref:5&#34;&gt;&lt;a href=&#34;#fn:5&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;5&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;starcoin.js implementing &lt;code&gt;generatedSignedMessage&lt;/code&gt;&lt;sup id=&#34;fnref:6&#34;&gt;&lt;a href=&#34;#fn:6&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;6&lt;/a&gt;&lt;/sup&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
     </item>
     <item>
       <title>pyenv</title>
@@ -2758,7 +2800,18 @@ but the wallet only exclude the Layer 2 gas fee to do so when you transfer all y
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;客户信息&lt;/p&gt;</description>
+&lt;p&gt;客户信息&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://crisp.chat/&#34;&gt;https://crisp.chat/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;IP 信息查询&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://ipapi.co/&#34;&gt;https://ipapi.co/&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     <item>
       <title>EIP 1559</title>
@@ -3016,7 +3069,8 @@ location @websocket {
 &lt;h2 id=&#34;fees&#34;&gt;Fees&lt;/h2&gt;
 &lt;p&gt;Some layer 2 chain like Optimism should plus l1 fee when executing transaction on layer 1.&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;Many Ethereum applications display estimated fees to users by multiplying the gas price by the gas limit. However, as discussed earlier, users on Optimism are charged both an L2 execution fee and an L1 data fee. As a result, you should display the sum of both of these fees to give users the most accurate estimate of the total cost of a transaction.&lt;/p&gt;</description>
+&lt;p&gt;Many Ethereum applications display estimated fees to users by multiplying the gas price by the gas limit. However, as discussed earlier, users on Optimism are charged both an L2 execution fee and an L1 data fee. As a result, you should display the sum of both of these fees to give users the most accurate estimate of the total cost of a transaction.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>Go Reflect</title>
@@ -3099,7 +3153,10 @@ location @websocket {
 &lt;hr&gt;
 &lt;ol&gt;
 &lt;li id=&#34;fn:1&#34;&gt;
-&lt;p&gt;&lt;a href=&#34;https://solscan.io/token/Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB&#34;&gt;USDT&lt;/a&gt;&amp;#160;&lt;a href=&#34;#fnref:1&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;a href=&#34;https://solscan.io/token/Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB&#34;&gt;USDT&lt;/a&gt;&amp;#160;&lt;a href=&#34;#fnref:1&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;</description>
     </item>
     <item>
       <title>Solana 101: 4. SPL NFT</title>
@@ -3162,7 +3219,10 @@ location @websocket {
 &lt;hr&gt;
 &lt;ol&gt;
 &lt;li id=&#34;fn:1&#34;&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.brianfriel.xyz/understanding-program-derived-addresses/&#34;&gt;Understanding Program Derived Addresses&lt;/a&gt;&amp;#160;&lt;a href=&#34;#fnref:1&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;a href=&#34;https://www.brianfriel.xyz/understanding-program-derived-addresses/&#34;&gt;Understanding Program Derived Addresses&lt;/a&gt;&amp;#160;&lt;a href=&#34;#fnref:1&#34; class=&#34;footnote-backref&#34; role=&#34;doc-backlink&#34;&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;</description>
     </item>
     <item>
       <title>Solana 101: 1. Develop Model</title>
@@ -3502,7 +3562,8 @@ and Bob want to swap some DAI for ETH. How could they do?&lt;/p&gt;</description
 &lt;li&gt;source: “Graphical Guide to Understanding Uniswap - EthHub.” Accessed August 23, 2022. &lt;a href=&#34;https://docs.ethhub.io/guides/graphical-guide-for-understanding-uniswap/&#34;&gt;https://docs.ethhub.io/guides/graphical-guide-for-understanding-uniswap/&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;blockquote&gt;
-&lt;p&gt;ERC20 tokens are the most common type of token built on top of Ethereum. They are fungible in nature, meaning that there isn’t a distinction between individual tokens. For example, if I have 100 metal marbles in my hand that are all the same size and color, it doesn’t matter which one I give you. In the same way, if I have 100 of the same ERC20 token, it doesn’t matter which one I give you. This contrasts with ERC721 tokens which are non-fungible tokens (NFTs) such as cryptokitties.&lt;/p&gt;</description>
+&lt;p&gt;ERC20 tokens are the most common type of token built on top of Ethereum. They are fungible in nature, meaning that there isn’t a distinction between individual tokens. For example, if I have 100 metal marbles in my hand that are all the same size and color, it doesn’t matter which one I give you. In the same way, if I have 100 of the same ERC20 token, it doesn’t matter which one I give you. This contrasts with ERC721 tokens which are non-fungible tokens (NFTs) such as cryptokitties.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>Your Makefiles are wrong</title>
@@ -3619,7 +3680,8 @@ and Bob want to swap some DAI for ETH. How could they do?&lt;/p&gt;</description
 &lt;p&gt;To solve this problem we should specify &lt;code&gt;MACOSX_DEPLOYMENT_TARGET&lt;/code&gt;：&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;I would imagine that there is Apple documentation on managing build settings in Xcode, but I don&amp;rsquo;t have a link offhand. There&amp;rsquo;s no Flutter-specific documentation of the process, if that&amp;rsquo;s what you mean; it isn&amp;rsquo;t any different in a Flutter macOS application as it would be any other macOS application.&lt;/p&gt;
-&lt;p&gt;If you don&amp;rsquo;t want to use Xcode, you can change &lt;code&gt;MACOSX_DEPLOYMENT_TARGET&lt;/code&gt; directly in &lt;code&gt;Runner.xcodeproj/project.pbxproj&lt;/code&gt;.&lt;/p&gt;</description>
+&lt;p&gt;If you don&amp;rsquo;t want to use Xcode, you can change &lt;code&gt;MACOSX_DEPLOYMENT_TARGET&lt;/code&gt; directly in &lt;code&gt;Runner.xcodeproj/project.pbxproj&lt;/code&gt;.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>Wecom Debug Mode</title>
@@ -3743,7 +3805,16 @@ stdlib.&lt;/p&gt;
 &lt;p&gt;As a miner, it&amp;rsquo;s responsible for executing block, it follows:&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;
-&lt;p&gt;Received some transactions from P2P network: &lt;a href=&#34;https://github.com/starcoinorg/starcoin/blob/fc4f61666be98c64161b08b94f12eddcec1a78f8/txpool/src/lib.rs#L214-L224&#34;&gt;EventHandler of PeerTransactionsMessage&lt;/a&gt;.&lt;/p&gt;</description>
+&lt;p&gt;Received some transactions from P2P network: &lt;a href=&#34;https://github.com/starcoinorg/starcoin/blob/fc4f61666be98c64161b08b94f12eddcec1a78f8/txpool/src/lib.rs#L214-L224&#34;&gt;EventHandler of PeerTransactionsMessage&lt;/a&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Import transactions into transactions pool as pending transactions: &lt;a href=&#34;https://github.com/starcoinorg/starcoin/blob/fc4f61666be98c64161b08b94f12eddcec1a78f8/txpool/src/pool/queue.rs#L267-L346&#34;&gt;txpool::pool::queue::TransactionQueue::import&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;During importing, it&amp;rsquo;ll verify those transactions by calling &lt;a href=&#34;https://github.com/starcoinorg/starcoin/blob/fc4f61666be98c64161b08b94f12eddcec1a78f8/txpool/src/pool/queue.rs#L321-L336&#34;&gt;verify_transaction&lt;/a&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Retrieve pending transactions and put it into the a block prepare to execute.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
     </item>
     <item>
       <title>Starcoin Node Debug</title>
@@ -3918,7 +3989,27 @@ stdlib.&lt;/p&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;strong&gt;Security&lt;/strong&gt; libp2p supports &amp;ldquo;upgrading&amp;rdquo; a connection provided by a transport into a securely encrypted channel. Currently support;&lt;/p&gt;</description>
+&lt;p&gt;&lt;strong&gt;Security&lt;/strong&gt; libp2p supports &amp;ldquo;upgrading&amp;rdquo; a connection provided by a transport into a securely encrypted channel. Currently support;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;TLS 1.3&lt;/li&gt;
+&lt;li&gt;Noise&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Peer Routing&lt;/strong&gt;: &lt;a href=&#34;https://notes.0081800.xyz/notes/20220615072945-distributed_hash_table_dht/&#34;&gt;Distributed Hash Table(DHT)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Two key pieces:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;PeerId&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;The way to locate them on the network to open a connection.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Content Discovery&lt;/strong&gt; content routing interface by using &lt;a href=&#34;https://notes.0081800.xyz/notes/20220615072945-distributed_hash_table_dht/&#34;&gt;DHT&lt;/a&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Messaging / PubSub&lt;/strong&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     <item>
       <title>P2P</title>
@@ -4072,40 +4163,40 @@ straightforward method of how to do binary search among tow sorted arrays.&lt;/p
 &lt;p&gt;Block is the basic element in a blockchain system, as we known blockchain system is just a ledger, which means a bookkeeping&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt; that recording of financial &lt;em&gt;transactions&lt;/em&gt;.
 In the blockchain system, those &lt;em&gt;transactions&lt;/em&gt; are stored in the blocks. In each block, the data stored in may look like:&lt;/p&gt;
 &lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th&gt;TXN&lt;/th&gt;
-          &lt;th&gt;FROM&lt;/th&gt;
-          &lt;th&gt;TO&lt;/th&gt;
-          &lt;th&gt;VALUE&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td&gt;#0&lt;/td&gt;
-          &lt;td&gt;God&lt;/td&gt;
-          &lt;td&gt;Cale&lt;/td&gt;
-          &lt;td&gt;100&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;#1&lt;/td&gt;
-          &lt;td&gt;Cale&lt;/td&gt;
-          &lt;td&gt;Alice&lt;/td&gt;
-          &lt;td&gt;10&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;#2&lt;/td&gt;
-          &lt;td&gt;Alice&lt;/td&gt;
-          &lt;td&gt;Bob&lt;/td&gt;
-          &lt;td&gt;1&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;#3&lt;/td&gt;
-          &lt;td&gt;Bob&lt;/td&gt;
-          &lt;td&gt;Mike&lt;/td&gt;
-          &lt;td&gt;0.5&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;TXN&lt;/th&gt;
+					&lt;th&gt;FROM&lt;/th&gt;
+					&lt;th&gt;TO&lt;/th&gt;
+					&lt;th&gt;VALUE&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;#0&lt;/td&gt;
+					&lt;td&gt;God&lt;/td&gt;
+					&lt;td&gt;Cale&lt;/td&gt;
+					&lt;td&gt;100&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;#1&lt;/td&gt;
+					&lt;td&gt;Cale&lt;/td&gt;
+					&lt;td&gt;Alice&lt;/td&gt;
+					&lt;td&gt;10&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;#2&lt;/td&gt;
+					&lt;td&gt;Alice&lt;/td&gt;
+					&lt;td&gt;Bob&lt;/td&gt;
+					&lt;td&gt;1&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;#3&lt;/td&gt;
+					&lt;td&gt;Bob&lt;/td&gt;
+					&lt;td&gt;Mike&lt;/td&gt;
+					&lt;td&gt;0.5&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;p&gt;Then what&amp;rsquo;s a blockchain? Just simply chain the blocks together, usually add a field to point to its parent:&lt;/p&gt;</description>
     </item>
@@ -4305,208 +4396,208 @@ Because I want to contribute code to it, maybe in the future.&lt;/p&gt;
 &lt;/ul&gt;
 &lt;h2 id=&#34;required-courses&#34;&gt;Required Courses&lt;/h2&gt;
 &lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th&gt;Code&lt;/th&gt;
-          &lt;th&gt;Name&lt;/th&gt;
-          &lt;th&gt;Credit&lt;/th&gt;
-          &lt;th&gt;Type&lt;/th&gt;
-          &lt;th&gt;Level&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/th&gt;
-          &lt;th&gt;Status&lt;sup id=&#34;fnref:2&#34;&gt;&lt;a href=&#34;#fn:2&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;2&lt;/a&gt;&lt;/sup&gt;&lt;/th&gt;
-          &lt;th&gt;Free Online Courses&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td&gt;03708&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-1-457.html&#34;&gt;中国近现代史纲要&lt;/a&gt;&lt;/td&gt;
-          &lt;td&gt;2&lt;/td&gt;
-          &lt;td&gt;Political&lt;/td&gt;
-          &lt;td&gt;5&lt;/td&gt;
-          &lt;td&gt;pending&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;03708&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-1-427.html&#34;&gt;马克思主义基本原理概论&lt;/a&gt;&lt;/td&gt;
-          &lt;td&gt;4&lt;/td&gt;
-          &lt;td&gt;Political&lt;/td&gt;
-          &lt;td&gt;5&lt;/td&gt;
-          &lt;td&gt;pending&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;00015&lt;/td&gt;
-          &lt;td&gt;英语（二）&lt;/td&gt;
-          &lt;td&gt;14&lt;/td&gt;
-          &lt;td&gt;Basic&lt;/td&gt;
-          &lt;td&gt;1&lt;/td&gt;
-          &lt;td&gt;passed&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;00023&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-1-827.html&#34;&gt;高等数学（工本）&lt;/a&gt;&lt;/td&gt;
-          &lt;td&gt;10&lt;/td&gt;
-          &lt;td&gt;Basic&lt;/td&gt;
-          &lt;td&gt;7&lt;/td&gt;
-          &lt;td&gt;pending&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;02197&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-7-410.html&#34;&gt;概率论与数理统计（二）&lt;/a&gt;&lt;/td&gt;
-          &lt;td&gt;3&lt;/td&gt;
-          &lt;td&gt;Basic&lt;/td&gt;
-          &lt;td&gt;7&lt;/td&gt;
-          &lt;td&gt;pending&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;02324&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-7-426.html&#34;&gt;离散数学&lt;/a&gt;&lt;/td&gt;
-          &lt;td&gt;4&lt;/td&gt;
-          &lt;td&gt;CS&lt;/td&gt;
-          &lt;td&gt;7&lt;/td&gt;
-          &lt;td&gt;pending&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://ke.qq.com/course/3551298&#34;&gt;腾讯课堂&lt;/a&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;04737&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-7-1419.html&#34;&gt;C++程序设计&lt;/a&gt;&lt;/td&gt;
-          &lt;td&gt;3&lt;/td&gt;
-          &lt;td&gt;CS&lt;/td&gt;
-          &lt;td&gt;1&lt;/td&gt;
-          &lt;td&gt;pending&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;04738&lt;/td&gt;
-          &lt;td&gt;C++程序设计（实践）&lt;/td&gt;
-          &lt;td&gt;2&lt;/td&gt;
-          &lt;td&gt;CS&lt;/td&gt;
-          &lt;td&gt;-&lt;/td&gt;
-          &lt;td&gt;pending&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;02326&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-7-1435.html&#34;&gt;操作系统&lt;/a&gt;&lt;/td&gt;
-          &lt;td&gt;4&lt;/td&gt;
-          &lt;td&gt;CS&lt;/td&gt;
-          &lt;td&gt;2&lt;/td&gt;
-          &lt;td&gt;pending&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;02327&lt;/td&gt;
-          &lt;td&gt;操作系统（实践）&lt;/td&gt;
-          &lt;td&gt;1&lt;/td&gt;
-          &lt;td&gt;CS&lt;/td&gt;
-          &lt;td&gt;-&lt;/td&gt;
-          &lt;td&gt;pending&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;02331&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-7-1292.html&#34;&gt;数据结构&lt;/a&gt;&lt;/td&gt;
-          &lt;td&gt;3&lt;/td&gt;
-          &lt;td&gt;CS&lt;/td&gt;
-          &lt;td&gt;2&lt;/td&gt;
-          &lt;td&gt;pending&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;04734&lt;/td&gt;
-          &lt;td&gt;数据结构（实践）&lt;/td&gt;
-          &lt;td&gt;2&lt;/td&gt;
-          &lt;td&gt;CS&lt;/td&gt;
-          &lt;td&gt;-&lt;/td&gt;
-          &lt;td&gt;pending&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;02325&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-7-2583.html&#34;&gt;计算机系统结构&lt;/a&gt;&lt;/td&gt;
-          &lt;td&gt;4&lt;/td&gt;
-          &lt;td&gt;CS&lt;/td&gt;
-          &lt;td&gt;3&lt;/td&gt;
-          &lt;td&gt;pending&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;04735&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-7-1295.html&#34;&gt;数据库系统原理&lt;/a&gt;&lt;/td&gt;
-          &lt;td&gt;4&lt;/td&gt;
-          &lt;td&gt;CS&lt;/td&gt;
-          &lt;td&gt;1&lt;/td&gt;
-          &lt;td&gt;pending&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;04736&lt;/td&gt;
-          &lt;td&gt;数据库系统原理（实践）&lt;/td&gt;
-          &lt;td&gt;2&lt;/td&gt;
-          &lt;td&gt;CS&lt;/td&gt;
-          &lt;td&gt;-&lt;/td&gt;
-          &lt;td&gt;pending&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;02333&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-7-1619.html&#34;&gt;软件工程&lt;/a&gt;&lt;/td&gt;
-          &lt;td&gt;3&lt;/td&gt;
-          &lt;td&gt;CS&lt;/td&gt;
-          &lt;td&gt;3&lt;/td&gt;
-          &lt;td&gt;pending&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;02334&lt;/td&gt;
-          &lt;td&gt;软件工程（实践）&lt;/td&gt;
-          &lt;td&gt;1&lt;/td&gt;
-          &lt;td&gt;CS&lt;/td&gt;
-          &lt;td&gt;-&lt;/td&gt;
-          &lt;td&gt;pending&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;04741&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-7-2582.html&#34;&gt;计算机网络原理&lt;/a&gt;&lt;/td&gt;
-          &lt;td&gt;4&lt;/td&gt;
-          &lt;td&gt;CS&lt;/td&gt;
-          &lt;td&gt;2&lt;/td&gt;
-          &lt;td&gt;pending&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;04747&lt;/td&gt;
-          &lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-7-3595.html&#34;&gt;Java语言程序设计（一）&lt;/a&gt;&lt;/td&gt;
-          &lt;td&gt;3&lt;/td&gt;
-          &lt;td&gt;CS&lt;/td&gt;
-          &lt;td&gt;1&lt;/td&gt;
-          &lt;td&gt;pending&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;04748&lt;/td&gt;
-          &lt;td&gt;Java语言程序设计（一）（实践）&lt;/td&gt;
-          &lt;td&gt;1&lt;/td&gt;
-          &lt;td&gt;CS&lt;/td&gt;
-          &lt;td&gt;1&lt;/td&gt;
-          &lt;td&gt;pending&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;10027&lt;/td&gt;
-          &lt;td&gt;计算机及应用专业毕业设计&lt;/td&gt;
-          &lt;td&gt;0&lt;/td&gt;
-          &lt;td&gt;CS&lt;/td&gt;
-          &lt;td&gt;1&lt;/td&gt;
-          &lt;td&gt;wait&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;Code&lt;/th&gt;
+					&lt;th&gt;Name&lt;/th&gt;
+					&lt;th&gt;Credit&lt;/th&gt;
+					&lt;th&gt;Type&lt;/th&gt;
+					&lt;th&gt;Level&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/th&gt;
+					&lt;th&gt;Status&lt;sup id=&#34;fnref:2&#34;&gt;&lt;a href=&#34;#fn:2&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;2&lt;/a&gt;&lt;/sup&gt;&lt;/th&gt;
+					&lt;th&gt;Free Online Courses&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;03708&lt;/td&gt;
+					&lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-1-457.html&#34;&gt;中国近现代史纲要&lt;/a&gt;&lt;/td&gt;
+					&lt;td&gt;2&lt;/td&gt;
+					&lt;td&gt;Political&lt;/td&gt;
+					&lt;td&gt;5&lt;/td&gt;
+					&lt;td&gt;pending&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;03708&lt;/td&gt;
+					&lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-1-427.html&#34;&gt;马克思主义基本原理概论&lt;/a&gt;&lt;/td&gt;
+					&lt;td&gt;4&lt;/td&gt;
+					&lt;td&gt;Political&lt;/td&gt;
+					&lt;td&gt;5&lt;/td&gt;
+					&lt;td&gt;pending&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;00015&lt;/td&gt;
+					&lt;td&gt;英语（二）&lt;/td&gt;
+					&lt;td&gt;14&lt;/td&gt;
+					&lt;td&gt;Basic&lt;/td&gt;
+					&lt;td&gt;1&lt;/td&gt;
+					&lt;td&gt;passed&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;00023&lt;/td&gt;
+					&lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-1-827.html&#34;&gt;高等数学（工本）&lt;/a&gt;&lt;/td&gt;
+					&lt;td&gt;10&lt;/td&gt;
+					&lt;td&gt;Basic&lt;/td&gt;
+					&lt;td&gt;7&lt;/td&gt;
+					&lt;td&gt;pending&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;02197&lt;/td&gt;
+					&lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-7-410.html&#34;&gt;概率论与数理统计（二）&lt;/a&gt;&lt;/td&gt;
+					&lt;td&gt;3&lt;/td&gt;
+					&lt;td&gt;Basic&lt;/td&gt;
+					&lt;td&gt;7&lt;/td&gt;
+					&lt;td&gt;pending&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;02324&lt;/td&gt;
+					&lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-7-426.html&#34;&gt;离散数学&lt;/a&gt;&lt;/td&gt;
+					&lt;td&gt;4&lt;/td&gt;
+					&lt;td&gt;CS&lt;/td&gt;
+					&lt;td&gt;7&lt;/td&gt;
+					&lt;td&gt;pending&lt;/td&gt;
+					&lt;td&gt;&lt;a href=&#34;https://ke.qq.com/course/3551298&#34;&gt;腾讯课堂&lt;/a&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;04737&lt;/td&gt;
+					&lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-7-1419.html&#34;&gt;C++程序设计&lt;/a&gt;&lt;/td&gt;
+					&lt;td&gt;3&lt;/td&gt;
+					&lt;td&gt;CS&lt;/td&gt;
+					&lt;td&gt;1&lt;/td&gt;
+					&lt;td&gt;pending&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;04738&lt;/td&gt;
+					&lt;td&gt;C++程序设计（实践）&lt;/td&gt;
+					&lt;td&gt;2&lt;/td&gt;
+					&lt;td&gt;CS&lt;/td&gt;
+					&lt;td&gt;-&lt;/td&gt;
+					&lt;td&gt;pending&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;02326&lt;/td&gt;
+					&lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-7-1435.html&#34;&gt;操作系统&lt;/a&gt;&lt;/td&gt;
+					&lt;td&gt;4&lt;/td&gt;
+					&lt;td&gt;CS&lt;/td&gt;
+					&lt;td&gt;2&lt;/td&gt;
+					&lt;td&gt;pending&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;02327&lt;/td&gt;
+					&lt;td&gt;操作系统（实践）&lt;/td&gt;
+					&lt;td&gt;1&lt;/td&gt;
+					&lt;td&gt;CS&lt;/td&gt;
+					&lt;td&gt;-&lt;/td&gt;
+					&lt;td&gt;pending&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;02331&lt;/td&gt;
+					&lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-7-1292.html&#34;&gt;数据结构&lt;/a&gt;&lt;/td&gt;
+					&lt;td&gt;3&lt;/td&gt;
+					&lt;td&gt;CS&lt;/td&gt;
+					&lt;td&gt;2&lt;/td&gt;
+					&lt;td&gt;pending&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;04734&lt;/td&gt;
+					&lt;td&gt;数据结构（实践）&lt;/td&gt;
+					&lt;td&gt;2&lt;/td&gt;
+					&lt;td&gt;CS&lt;/td&gt;
+					&lt;td&gt;-&lt;/td&gt;
+					&lt;td&gt;pending&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;02325&lt;/td&gt;
+					&lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-7-2583.html&#34;&gt;计算机系统结构&lt;/a&gt;&lt;/td&gt;
+					&lt;td&gt;4&lt;/td&gt;
+					&lt;td&gt;CS&lt;/td&gt;
+					&lt;td&gt;3&lt;/td&gt;
+					&lt;td&gt;pending&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;04735&lt;/td&gt;
+					&lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-7-1295.html&#34;&gt;数据库系统原理&lt;/a&gt;&lt;/td&gt;
+					&lt;td&gt;4&lt;/td&gt;
+					&lt;td&gt;CS&lt;/td&gt;
+					&lt;td&gt;1&lt;/td&gt;
+					&lt;td&gt;pending&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;04736&lt;/td&gt;
+					&lt;td&gt;数据库系统原理（实践）&lt;/td&gt;
+					&lt;td&gt;2&lt;/td&gt;
+					&lt;td&gt;CS&lt;/td&gt;
+					&lt;td&gt;-&lt;/td&gt;
+					&lt;td&gt;pending&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;02333&lt;/td&gt;
+					&lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-7-1619.html&#34;&gt;软件工程&lt;/a&gt;&lt;/td&gt;
+					&lt;td&gt;3&lt;/td&gt;
+					&lt;td&gt;CS&lt;/td&gt;
+					&lt;td&gt;3&lt;/td&gt;
+					&lt;td&gt;pending&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;02334&lt;/td&gt;
+					&lt;td&gt;软件工程（实践）&lt;/td&gt;
+					&lt;td&gt;1&lt;/td&gt;
+					&lt;td&gt;CS&lt;/td&gt;
+					&lt;td&gt;-&lt;/td&gt;
+					&lt;td&gt;pending&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;04741&lt;/td&gt;
+					&lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-7-2582.html&#34;&gt;计算机网络原理&lt;/a&gt;&lt;/td&gt;
+					&lt;td&gt;4&lt;/td&gt;
+					&lt;td&gt;CS&lt;/td&gt;
+					&lt;td&gt;2&lt;/td&gt;
+					&lt;td&gt;pending&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;04747&lt;/td&gt;
+					&lt;td&gt;&lt;a href=&#34;https://www.zikao365.com/shiti/downlist-7-3595.html&#34;&gt;Java语言程序设计（一）&lt;/a&gt;&lt;/td&gt;
+					&lt;td&gt;3&lt;/td&gt;
+					&lt;td&gt;CS&lt;/td&gt;
+					&lt;td&gt;1&lt;/td&gt;
+					&lt;td&gt;pending&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;04748&lt;/td&gt;
+					&lt;td&gt;Java语言程序设计（一）（实践）&lt;/td&gt;
+					&lt;td&gt;1&lt;/td&gt;
+					&lt;td&gt;CS&lt;/td&gt;
+					&lt;td&gt;1&lt;/td&gt;
+					&lt;td&gt;pending&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;10027&lt;/td&gt;
+					&lt;td&gt;计算机及应用专业毕业设计&lt;/td&gt;
+					&lt;td&gt;0&lt;/td&gt;
+					&lt;td&gt;CS&lt;/td&gt;
+					&lt;td&gt;1&lt;/td&gt;
+					&lt;td&gt;wait&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;p&gt;Summary:&lt;/p&gt;</description>
     </item>
@@ -4711,7 +4802,8 @@ everything was prefect.&lt;/p&gt;
 queues: &lt;strong&gt;Each RX queue is pinned to a separate CPU&lt;/strong&gt;.&lt;/p&gt;
 &lt;h2 id=&#34;multi-queue-hashing-algorithms&#34;&gt;Multi-queue hashing algorithms&lt;/h2&gt;
 &lt;blockquote&gt;
-&lt;p&gt;Use a hash from packet to decide the RX queue number. The hash is usually counted from a tuple (src IP, dst IP, src port, dst port). This guarantees that packets for a single flow will always end up on exactly the same RX queue, and reordering of packets within a single flow can&amp;rsquo;t happen.&lt;/p&gt;</description>
+&lt;p&gt;Use a hash from packet to decide the RX queue number. The hash is usually counted from a tuple (src IP, dst IP, src port, dst port). This guarantees that packets for a single flow will always end up on exactly the same RX queue, and reordering of packets within a single flow can&amp;rsquo;t happen.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>iptables</title>
@@ -4754,7 +4846,16 @@ queues: &lt;strong&gt;Each RX queue is pinned to a separate CPU&lt;/strong&gt;.&
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Multiple threads with NUMA, and with multiple receiver ips to fit in &lt;em&gt;multi-queue hash algorithm&lt;/em&gt;.
-Also note that there is a lock contention on the UDP receive buffer side, see Rivera, Diego, Eduardo Acha, Jose Piquer, and Javier Bustos-Jimenez. “Analysis of Linux UDP Sockets Concurrent Performance.” In 2014 33rd International Conference of the Chilean Computer Science Society (SCCC), 65–69. Talca: IEEE, 2014. &lt;a href=&#34;https://doi.org/10.1109/SCCC.2014.8&#34;&gt;https://doi.org/10.1109/SCCC.2014.8&lt;/a&gt;.&lt;/p&gt;</description>
+Also note that there is a lock contention on the UDP receive buffer side, see Rivera, Diego, Eduardo Acha, Jose Piquer, and Javier Bustos-Jimenez. “Analysis of Linux UDP Sockets Concurrent Performance.” In 2014 33rd International Conference of the Chilean Computer Science Society (SCCC), 65–69. Talca: IEEE, 2014. &lt;a href=&#34;https://doi.org/10.1109/SCCC.2014.8&#34;&gt;https://doi.org/10.1109/SCCC.2014.8&lt;/a&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;code&gt;SO_REUSEPORT&lt;/code&gt; to avoid the lock on the UDP receive buffer.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;When this flag is set on a socket descriptor, Linux will allow many processes to bind to the same port. In fact, any number of processes will be allowed to bind and the load will be spread across them.&lt;/p&gt;
+&lt;p&gt;With SO_REUSEPORT each of the processes will have a separate socket descriptor. Therefore each will own a dedicated UDP receive buffer. This avoids the contention issues previously encountered:&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
     </item>
     <item>
       <title>UDP</title>
@@ -6101,7 +6202,9 @@ Then we use a HashSet to store appeared letters. When there is no more letters a
 &lt;p&gt;The maximal of &lt;em&gt;INT_MAX&lt;/em&gt; before carry is \(\frac{INT\_MAX}{10}\). We continue compare &lt;code&gt;pop&lt;/code&gt; with the suffix of &lt;em&gt;INT_MAX&lt;/em&gt;, &lt;code&gt;7&lt;/code&gt;, if maximal before carry is equal to \(\frac{INT\_MAX}{10}\).&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;The minimal of &lt;em&gt;INT_MIN&lt;/em&gt; before carry is \(\frac{INT\_MIN}{10}\) too. We continue compare &lt;code&gt;pop&lt;/code&gt; with the suffix of &lt;em&gt;INT_MIN&lt;/em&gt;, &lt;code&gt;-8&lt;/code&gt;, if minimal before carry is equal to \(\frac{INT\_MIN}{10}\).&lt;/p&gt;</description>
+&lt;p&gt;The minimal of &lt;em&gt;INT_MIN&lt;/em&gt; before carry is \(\frac{INT\_MIN}{10}\) too. We continue compare &lt;code&gt;pop&lt;/code&gt; with the suffix of &lt;em&gt;INT_MIN&lt;/em&gt;, &lt;code&gt;-8&lt;/code&gt;, if minimal before carry is equal to \(\frac{INT\_MIN}{10}\).&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     <item>
       <title>LeetCode101: 946. Validate Stack Sequences</title>
@@ -7116,7 +7219,9 @@ Otherwise set &lt;code&gt;left&lt;/code&gt; to the new position and continue.&lt
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Expressive&lt;/p&gt;
-&lt;p&gt;Show brand colors at memorable moments that reinforce your brand&amp;rsquo;s style.&lt;/p&gt;</description>
+&lt;p&gt;Show brand colors at memorable moments that reinforce your brand&amp;rsquo;s style.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     <item>
       <title>GTK</title>
@@ -7207,26 +7312,26 @@ Otherwise set &lt;code&gt;left&lt;/code&gt; to the new position and continue.&lt
 &lt;/ul&gt;
 &lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;
 &lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th&gt;Platform&lt;/th&gt;
-          &lt;th&gt;Documentation&lt;/th&gt;
-          &lt;th&gt;Community&lt;/th&gt;
-          &lt;th&gt;Activity&lt;/th&gt;
-          &lt;th&gt;Most Activity Period&lt;/th&gt;
-          &lt;th&gt;Native UI&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td&gt;Cross platform&lt;/td&gt;
-          &lt;td&gt;Leak&lt;/td&gt;
-          &lt;td&gt;5.7k stars&lt;/td&gt;
-          &lt;td&gt;Yes&lt;/td&gt;
-          &lt;td&gt;2019-2021&lt;/td&gt;
-          &lt;td&gt;No&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;Platform&lt;/th&gt;
+					&lt;th&gt;Documentation&lt;/th&gt;
+					&lt;th&gt;Community&lt;/th&gt;
+					&lt;th&gt;Activity&lt;/th&gt;
+					&lt;th&gt;Most Activity Period&lt;/th&gt;
+					&lt;th&gt;Native UI&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;Cross platform&lt;/td&gt;
+					&lt;td&gt;Leak&lt;/td&gt;
+					&lt;td&gt;5.7k stars&lt;/td&gt;
+					&lt;td&gt;Yes&lt;/td&gt;
+					&lt;td&gt;2019-2021&lt;/td&gt;
+					&lt;td&gt;No&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;h2 id=&#34;conclusion&#34;&gt;Conclusion&lt;/h2&gt;
 &lt;blockquote&gt;
@@ -7248,26 +7353,26 @@ Otherwise set &lt;code&gt;left&lt;/code&gt; to the new position and continue.&lt
 &lt;/ul&gt;
 &lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;
 &lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th&gt;Platform&lt;/th&gt;
-          &lt;th&gt;Documentation&lt;/th&gt;
-          &lt;th&gt;Community&lt;/th&gt;
-          &lt;th&gt;Activity&lt;/th&gt;
-          &lt;th&gt;Most Activity Period&lt;/th&gt;
-          &lt;th&gt;Native UI&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td&gt;Cross platform&lt;/td&gt;
-          &lt;td&gt;Leak&lt;/td&gt;
-          &lt;td&gt;3.5k stars&lt;/td&gt;
-          &lt;td&gt;Kind of&lt;/td&gt;
-          &lt;td&gt;2020&lt;/td&gt;
-          &lt;td&gt;No&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;Platform&lt;/th&gt;
+					&lt;th&gt;Documentation&lt;/th&gt;
+					&lt;th&gt;Community&lt;/th&gt;
+					&lt;th&gt;Activity&lt;/th&gt;
+					&lt;th&gt;Most Activity Period&lt;/th&gt;
+					&lt;th&gt;Native UI&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;Cross platform&lt;/td&gt;
+					&lt;td&gt;Leak&lt;/td&gt;
+					&lt;td&gt;3.5k stars&lt;/td&gt;
+					&lt;td&gt;Kind of&lt;/td&gt;
+					&lt;td&gt;2020&lt;/td&gt;
+					&lt;td&gt;No&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;h2 id=&#34;conclusion&#34;&gt;Conclusion&lt;/h2&gt;
 &lt;ul&gt;
@@ -7599,7 +7704,15 @@ b. Otherwise move it to &amp;ldquo;Some day&amp;rdquo;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;WHEN&lt;/strong&gt; the TFO is avaiable.&lt;/p&gt;
-&lt;p&gt;TFO support is now avaiable in Linux 3.7+ kernels, and should be enabled by a viable option in both client and server side.&lt;/p&gt;</description>
+&lt;p&gt;TFO support is now avaiable in Linux 3.7+ kernels, and should be enabled by a viable option in both client and server side.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;WHAT&lt;/strong&gt; limitations does TFO have?&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Maximum size limited.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Controlling Queue Delay</title>
@@ -7631,7 +7744,9 @@ In the internet, large buffer is used everywhere:&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;em&gt;How&lt;/em&gt; to sloves the problem?
-AQM(active queue management) is the known solution, but it&amp;rsquo;s difficult to implement, so even it has been known two decades but still not been widely deployed.&lt;/p&gt;</description>
+AQM(active queue management) is the known solution, but it&amp;rsquo;s difficult to implement, so even it has been known two decades but still not been widely deployed.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     <item>
       <title>CoDel</title>
@@ -7807,7 +7922,10 @@ AQM(active queue management) is the known solution, but it&amp;rsquo;s difficult
 &lt;p&gt;e.g. &amp;ldquo;&lt;strong&gt;The&lt;/strong&gt; Land and Save We Live &lt;strong&gt;On&lt;/strong&gt;&amp;rdquo;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;Capitalize sub-phrase as if they were their own title&lt;/p&gt;</description>
+&lt;p&gt;Capitalize sub-phrase as if they were their own title&lt;/p&gt;
+&lt;p&gt;e.g. &amp;ldquo;The Lonely Reindeer: &lt;strong&gt;A&lt;/strong&gt; Christmas Story&amp;rdquo;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
     </item>
     <item>
       <title>Patterns of Distributed Systems: Quorum</title>
@@ -7855,7 +7973,29 @@ AQM(active queue management) is the known solution, but it&amp;rsquo;s difficult
 &lt;li&gt;&lt;strong&gt;Do&lt;/strong&gt; tell your manager clearly if there’s something you’re looking for in your career which your current role isn’t providing.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Don&amp;rsquo;t&lt;/strong&gt; withhold concerns or aspirations from your manager.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;The worst you do above:&lt;/p&gt;</description>
+&lt;p&gt;The worst you do above:&lt;/p&gt;
+&lt;figure&gt;
+        &lt;img loading=&#34;lazy&#34; src=&#34;https://notes.0081800.xyz/ox-hugo/2022-01-07_11-15-32_leaving-flowchart.png&#34;/&gt; 
+    &lt;/figure&gt;
+
+&lt;p&gt;But how can I avoid afraid of leaving?&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Match your notice period to the handover period&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Hand over: key services and systems, knowledge, documentation, helping hire replacement,helping communicate your departure to the wider team.&lt;/li&gt;
+&lt;li&gt;Avoid giving to much notice&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Team without you&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Don&amp;rsquo;t sabotage&lt;/li&gt;
+&lt;li&gt;Help other people take on larger roles&lt;/li&gt;
+&lt;li&gt;Fresh thiking&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Crypto: the good, the bad and the ugly</title>
@@ -8219,7 +8359,8 @@ AQM(active queue management) is the known solution, but it&amp;rsquo;s difficult
 &lt;h2 id=&#34;what-exactly-is-the-difference-between-web3-blockchain-and-cryptocurrency&#34;&gt;What exactly is the difference between Web3, blockchain, and cryptocurrency&lt;/h2&gt;
 &lt;blockquote&gt;
 &lt;p&gt;You can think of blockchain and cryptocurrency as technological implementation details, and Web3 as the communities, businesses, and social relationships that form on top of that technology.
-A similar analogy would be the original World Wide Web, which could have been construed as a rebrand of the underlying technologies of HTML over HTTP over TCP/IP. Those protocols have served as the foundation for virtually all web content for the last 30 years, but it’d certainly be unfair to describe “the Web” as merely a rebranding of HTML/HTTP/TCP/IP since what happens on top of those protocols is much bigger than just the protocols themselves.&lt;/p&gt;</description>
+A similar analogy would be the original World Wide Web, which could have been construed as a rebrand of the underlying technologies of HTML over HTTP over TCP/IP. Those protocols have served as the foundation for virtually all web content for the last 30 years, but it’d certainly be unfair to describe “the Web” as merely a rebranding of HTML/HTTP/TCP/IP since what happens on top of those protocols is much bigger than just the protocols themselves.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>Smart contracts</title>
@@ -8482,7 +8623,10 @@ A similar analogy would be the original World Wide Web, which could have been co
 &lt;p&gt;&amp;ldquo;AMA: I make $100K+ ARR from my microstartups&amp;rdquo; (3 months ago): &lt;a href=&#34;https://news.ycombinator.com/item?id=28561132&#34;&gt;https://news.ycombinator.com/item?id=28561132&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&amp;ldquo;Show HN: I passed up an opportunity to make $200K from my microstartup&amp;rdquo; (2020): &lt;a href=&#34;https://twitter.com/1HaKr/status/1301142901510995969&#34;&gt;https://twitter.com/1HaKr/status/1301142901510995969&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&amp;ldquo;Show HN: My Indie Hacker goal - Earn $100 a day to keep your desk job away&amp;rdquo; (2020): &lt;a href=&#34;https://news.ycombinator.com/item?id=24304674&#34;&gt;https://news.ycombinator.com/item?id=24304674&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&amp;ldquo;Show HN: I made $9000 posting on Hacker News about my microstartup&amp;rdquo; (2020): &lt;a href=&#34;https://news.ycombinator.com/submitted?id=1hakr&#34;&gt;https://news.ycombinator.com/submitted?id=1hakr&lt;/a&gt;&lt;/p&gt;</description>
+&lt;p&gt;&amp;ldquo;Show HN: I made $9000 posting on Hacker News about my microstartup&amp;rdquo; (2020): &lt;a href=&#34;https://news.ycombinator.com/submitted?id=1hakr&#34;&gt;https://news.ycombinator.com/submitted?id=1hakr&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;And so on: &lt;a href=&#34;https://news.ycombinator.com/submitted?id=1hakr&#34;&gt;https://news.ycombinator.com/submitted?id=1hakr&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;To answer the question &amp;ldquo;how do you advertise your products?&amp;rdquo;, clearly it is to spam Hacker News until you get lucky.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>Ledger, the first peer-reviewed journal dedicated to the study of blockchains and cryptocurrencies!</title>
@@ -8566,7 +8710,8 @@ A similar analogy would be the original World Wide Web, which could have been co
 &lt;li&gt;Nothing is lost or duplicated (exactly once)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;blockquote&gt;
-&lt;p&gt;Given that Flink recovers from faults by rewinding and replaying the source data streams, when the ideal situation is described as exactly once this does not mean that every event will be processed exactly once. Instead, it means that every event will affect the state being managed by Flink exactly once.&lt;/p&gt;</description>
+&lt;p&gt;Given that Flink recovers from faults by rewinding and replaying the source data streams, when the ideal situation is described as exactly once this does not mean that every event will be processed exactly once. Instead, it means that every event will affect the state being managed by Flink exactly once.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>Wikipedia: Chandy–Lamport algorithm</title>
@@ -8597,7 +8742,13 @@ A similar analogy would be the original World Wide Web, which could have been co
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;em&gt;checkpoint barriers&lt;/em&gt; flow through the job graph, indicating the part of the stream before and after each checkpoint.&lt;/p&gt;
-&lt;p&gt;Checkpoint &lt;em&gt;n&lt;/em&gt; will contain the state of each operator that resulted from having consumed &lt;strong&gt;every event before checkpoint barrier n, and none of the events after it&lt;/strong&gt;.&lt;/p&gt;</description>
+&lt;p&gt;Checkpoint &lt;em&gt;n&lt;/em&gt; will contain the state of each operator that resulted from having consumed &lt;strong&gt;every event before checkpoint barrier n, and none of the events after it&lt;/strong&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;As each operator in the job graph receives one of these barriers, it records its state.&lt;/p&gt;
+&lt;p&gt;Operators with two input streams (such as a CoProcessFunction) perform barrier alignment so that the snapshot will reflect the state resulting from consuming events from both input streams up to (but not past) both barriers.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
     </item>
     <item>
       <title>Flink Checkpoint</title>
@@ -8660,7 +8811,8 @@ A similar analogy would be the original World Wide Web, which could have been co
 &lt;p&gt;Large amount state will cause OOM.&lt;/p&gt;
 &lt;h2 id=&#34;conclusion&#34;&gt;Conclusion&lt;/h2&gt;
 &lt;blockquote&gt;
-&lt;p&gt;Both of these state backends are able to do asynchronous snapshotting, meaning that they can take a snapshot without impeding the ongoing stream processing.&lt;/p&gt;</description>
+&lt;p&gt;Both of these state backends are able to do asynchronous snapshotting, meaning that they can take a snapshot without impeding the ongoing stream processing.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>Fault Tolerance via State Snapshots</title>
@@ -8700,7 +8852,8 @@ A similar analogy would be the original World Wide Web, which could have been co
 &lt;/blockquote&gt;
 &lt;h2 id=&#34;how-the-stateful-streaming-processing-works-on-a-distributed-cluster&#34;&gt;How the stateful streaming processing works on  a distributed cluster?&lt;/h2&gt;
 &lt;blockquote&gt;
-&lt;p&gt;The set of parallel instances of a stateful operator is effectively a sharded key-value store. Each parallel instance is responsible for handling events for a specific group of keys, and the state for those keys is kept locally.&lt;/p&gt;</description>
+&lt;p&gt;The set of parallel instances of a stateful operator is effectively a sharded key-value store. Each parallel instance is responsible for handling events for a specific group of keys, and the state for those keys is kept locally.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>Timely Stream Processing</title>
@@ -8722,7 +8875,8 @@ A similar analogy would be the original World Wide Web, which could have been co
 &lt;li&gt;tags: &lt;a href=&#34;https://notes.0081800.xyz/notes/20220104105628-flink_parallel_dataflows/&#34;&gt;Flink Parallel Dataflows&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;blockquote&gt;
-&lt;p&gt;Redistributing streams (as between map() and keyBy/window above, as well as between keyBy/window and Sink) change the partitioning of streams. Each operator subtask sends data to different target subtasks, depending on the selected transformation. Examples are keyBy() (which re-partitions by hashing the key), broadcast(), or rebalance() (which re-partitions randomly). In a redistributing exchange the ordering among the elements is only preserved within each pair of sending and receiving subtasks (for example, subtask[1] of map() and subtask[2] of keyBy/window). So, for example, the redistribution between the keyBy/window and the Sink operators shown above introduces non-determinism regarding the order in which the aggregated results for different keys arrive at the Sink.&lt;/p&gt;</description>
+&lt;p&gt;Redistributing streams (as between map() and keyBy/window above, as well as between keyBy/window and Sink) change the partitioning of streams. Each operator subtask sends data to different target subtasks, depending on the selected transformation. Examples are keyBy() (which re-partitions by hashing the key), broadcast(), or rebalance() (which re-partitions randomly). In a redistributing exchange the ordering among the elements is only preserved within each pair of sending and receiving subtasks (for example, subtask[1] of map() and subtask[2] of keyBy/window). So, for example, the redistribution between the keyBy/window and the Sink operators shown above introduces non-determinism regarding the order in which the aggregated results for different keys arrive at the Sink.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>One-to-one</title>
@@ -8859,7 +9013,24 @@ A similar analogy would be the original World Wide Web, which could have been co
 &lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;Attestation&lt;/p&gt;
-&lt;p&gt;If a validator isn&amp;rsquo;t chosen to propose a new shard block, they&amp;rsquo;ll have to attest to another validator&amp;rsquo;s proposal and confirm that everything looks as it should. It&amp;rsquo;s the attestation that is recorded in the beacon chain rather than the transaction itself.&lt;/p&gt;</description>
+&lt;p&gt;If a validator isn&amp;rsquo;t chosen to propose a new shard block, they&amp;rsquo;ll have to attest to another validator&amp;rsquo;s proposal and confirm that everything looks as it should. It&amp;rsquo;s the attestation that is recorded in the beacon chain rather than the transaction itself.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;At least 128 validators are required to attest to each shard block – this is known as a &amp;ldquo;committee.&amp;rdquo;&lt;/li&gt;
+&lt;li&gt;The committee has a time-frame in which to propose and validate a shard block. This is known as a &amp;ldquo;slot.&amp;rdquo;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Only one valid block is created per slot, and there are 32 slots in an &amp;ldquo;epoch.&amp;rdquo; After each epoch, the committee is disbanded and reformed with different, random participants. This helps keep shards safe from committees of bad actors.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Crosslinks&lt;/p&gt;
+&lt;p&gt;Once a new shard block proposal has enough attestations, a &amp;ldquo;crosslink&amp;rdquo; is created which confirms the inclusion of the block and your transaction in the beacon chain.&lt;/p&gt;
+&lt;p&gt;Once there&amp;rsquo;s a crosslink, the validator who proposed the block gets their reward.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Finality&lt;/p&gt;
+&lt;p&gt;In distributed networks, a transaction has &amp;ldquo;finality&amp;rdquo; when it&amp;rsquo;s part of a block that can&amp;rsquo;t change.&lt;/p&gt;
+&lt;p&gt;To do this in proof-of-stake, Casper, a finality protocol, gets validators to agree on the state of a block at certain checkpoints. So long as 2/3 of the validators agree, the block is finalised. Validators will lose their entire stake if they try and revert this later on via a 51% attack.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
     </item>
     <item>
       <title>ETH</title>
@@ -8898,7 +9069,12 @@ A similar analogy would be the original World Wide Web, which could have been co
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Validators are chosen at random to create blocks and are responsible for checking and confirming blocks they don&amp;rsquo;t create.&lt;/p&gt;
-&lt;p&gt;user&amp;rsquo;s stake is also used as a way to incentivise good validator behavior. For example, a user can lose a portion of their stake for things like going offline (failing to validate) or their entire stake for deliberate collusion.&lt;/p&gt;</description>
+&lt;p&gt;user&amp;rsquo;s stake is also used as a way to incentivise good validator behavior. For example, a user can lose a portion of their stake for things like going offline (failing to validate) or their entire stake for deliberate collusion.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;If you attest to malicious blocks, you lose your stake.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;</description>
     </item>
     <item>
       <title>Ethereum</title>
@@ -9296,7 +9472,8 @@ Content-Type: application/json
 &lt;p&gt;&lt;em&gt;context&lt;/em&gt; &amp;ndash; its network of associations, relationships, and connections to other information.&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;blockquote&gt;
-&lt;p&gt;But Luhmann often remarked that he never forced himself to do anything he didn’t feel like doing: “I only do what is easy. I only write when I immediately know how to do it. If I falter for a moment, I put the matter aside and do something else” (Luhmann et al., 1987, 154f).&lt;/p&gt;</description>
+&lt;p&gt;But Luhmann often remarked that he never forced himself to do anything he didn’t feel like doing: “I only do what is easy. I only write when I immediately know how to do it. If I falter for a moment, I put the matter aside and do something else” (Luhmann et al., 1987, 154f).&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>How To Take Smart Notes With Org-mode</title>
@@ -9402,24 +9579,24 @@ Content-Type: application/json
       <description>&lt;h2 id=&#34;words-of-to-kill-a-mockingbird&#34;&gt;Words of To Kill A Mockingbird&lt;/h2&gt;
 &lt;h3 id=&#34;hostess&#34;&gt;hostess&lt;/h3&gt;
 &lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th&gt;position&lt;/th&gt;
-          &lt;th&gt;ease&lt;/th&gt;
-          &lt;th&gt;box&lt;/th&gt;
-          &lt;th&gt;interval&lt;/th&gt;
-          &lt;th&gt;due&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td&gt;front&lt;/td&gt;
-          &lt;td&gt;2.5&lt;/td&gt;
-          &lt;td&gt;0&lt;/td&gt;
-          &lt;td&gt;0&lt;/td&gt;
-          &lt;td&gt;2021-12-24T14:03:09Z&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;position&lt;/th&gt;
+					&lt;th&gt;ease&lt;/th&gt;
+					&lt;th&gt;box&lt;/th&gt;
+					&lt;th&gt;interval&lt;/th&gt;
+					&lt;th&gt;due&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;front&lt;/td&gt;
+					&lt;td&gt;2.5&lt;/td&gt;
+					&lt;td&gt;0&lt;/td&gt;
+					&lt;td&gt;0&lt;/td&gt;
+					&lt;td&gt;2021-12-24T14:03:09Z&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;h4 id=&#34;back&#34;&gt;Back&lt;/h4&gt;
 &lt;p&gt;&lt;code&gt;Noun&lt;/code&gt; &lt;a href=&#34;https://audio.oxforddictionaries.com/en/mp3/hostess%5Fgb%5F1.mp3&#34;&gt;&lt;em&gt;ˈhəʊstəs&lt;/em&gt;&lt;/a&gt;
@@ -9436,24 +9613,24 @@ Content-Type: application/json
 &lt;/ul&gt;
 &lt;h3 id=&#34;incurable&#34;&gt;incurable&lt;/h3&gt;
 &lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th&gt;position&lt;/th&gt;
-          &lt;th&gt;ease&lt;/th&gt;
-          &lt;th&gt;box&lt;/th&gt;
-          &lt;th&gt;interval&lt;/th&gt;
-          &lt;th&gt;due&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td&gt;front&lt;/td&gt;
-          &lt;td&gt;2.5&lt;/td&gt;
-          &lt;td&gt;0&lt;/td&gt;
-          &lt;td&gt;0&lt;/td&gt;
-          &lt;td&gt;2021-12-24T14:02:18Z&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;position&lt;/th&gt;
+					&lt;th&gt;ease&lt;/th&gt;
+					&lt;th&gt;box&lt;/th&gt;
+					&lt;th&gt;interval&lt;/th&gt;
+					&lt;th&gt;due&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;front&lt;/td&gt;
+					&lt;td&gt;2.5&lt;/td&gt;
+					&lt;td&gt;0&lt;/td&gt;
+					&lt;td&gt;0&lt;/td&gt;
+					&lt;td&gt;2021-12-24T14:02:18Z&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;h4 id=&#34;back&#34;&gt;Back&lt;/h4&gt;
 &lt;p&gt;&lt;code&gt;Adjective&lt;/code&gt; &lt;a href=&#34;https://audio.oxforddictionaries.com/en/mp3/incurable%5Fgb%5F1.mp3&#34;&gt;&lt;em&gt;ɪnˈkjʊərəb(ə)l&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
@@ -9637,7 +9814,9 @@ What abou&lt;del&gt;t you&lt;/del&gt;?&lt;/li&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;Excuse me, Coul&lt;del&gt;d you&lt;/del&gt; tell me how I can get to Pret A Monger?&lt;/p&gt;
-&lt;p&gt;get to -&amp;gt; geto&lt;/p&gt;</description>
+&lt;p&gt;get to -&amp;gt; geto&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     <item>
       <title>英语习语</title>
@@ -9793,7 +9972,14 @@ I&amp;rsquo;d like to try them on.&lt;/li&gt;
 &lt;h2 id=&#34;would-like-委婉表示想要-do-sth-dot&#34;&gt;would like 委婉表示想要 do sth.&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;I&amp;rsquo;d like to see some casual shirts.&lt;/p&gt;</description>
+&lt;p&gt;I&amp;rsquo;d like to see some casual shirts.&lt;/p&gt;
+&lt;p&gt;&amp;rsquo;d = would&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;I want to buy a birthday gift for my sister
+want to 直接，适合朋友之间对话。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     <item>
       <title>英语词性</title>
@@ -10003,7 +10189,21 @@ I&amp;rsquo;d like to try them on.&lt;/li&gt;
 &lt;h4 id=&#34;三种工作模式&#34;&gt;三种工作模式&lt;/h4&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;中断驱动模式（interrupt driven）：默认模式。可通过 io_uring_enter() 提交 I/O 请求，然后直接检查 CQ 状态判断是否完成。&lt;/p&gt;</description>
+&lt;p&gt;中断驱动模式（interrupt driven）：默认模式。可通过 io_uring_enter() 提交 I/O 请求，然后直接检查 CQ 状态判断是否完成。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;轮询模式（polled）&lt;/p&gt;
+&lt;p&gt;需要文件系统和块设备支持轮询功能。对比中断驱动方式，这种方式延迟更低，但可能会小号更多的 CPU 资源。&lt;/p&gt;
+&lt;p&gt;只有指定了 O_DIRECT 标识位的的文件描述符才能使用这种模式。但一个读或写请求提交给轮询上下文（polled context）之后，
+应用必须调用 &lt;code&gt;io_uring_enter()&lt;/code&gt; 来轮询 CQ 队列，判断请求是否已经完成。&lt;/p&gt;
+&lt;p&gt;同一个 &lt;code&gt;io_uring&lt;/code&gt; 不支持混合使用轮询和非轮询模式。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;内核轮询模式（kernel polled）&lt;/p&gt;
+&lt;p&gt;创建一个内核线程（kernel thread）来执行 SQ 的轮询工作。应用无需切换到内核态牛结果出发 I/O 操作。通过 SQ 来提交 SQE，以及监控 CQ 的完成状态，应用无需任何系统调用，就能提交和收割 I/O（submit and reap I/Os）。&lt;/p&gt;
+&lt;p&gt;如果内核线程的空闲时间超过了用户的配置值，它会通知应用，然后进入 idle 状态。 这种情况下，应用必须调用 io_uring_enter() 来唤醒内核线程。如果 I/O 一直很繁忙，内核线性是不会 sleep 的。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     <item>
       <title>Scala lsp-metals</title>
@@ -11590,7 +11790,9 @@ Reducer 可以生成输出记录。&lt;/li&gt;
 &lt;/code&gt;&lt;/pre&gt;&lt;blockquote&gt;
 &lt;p&gt;因为 &lt;code&gt;cargo-edit&lt;/code&gt; 很方便，所以你可能已经安装过它。部分读者会感到困惑是因为像
 &lt;code&gt;cargo new&lt;/code&gt;, &lt;code&gt;cargo build&lt;/code&gt;, &lt;code&gt;cargo test&lt;/code&gt;, &lt;code&gt;cargo run&lt;/code&gt; 等子命令都内置在 cargo 中，
-但是 &lt;code&gt;cargo add&lt;/code&gt; 没有。&lt;/p&gt;</description>
+但是 &lt;code&gt;cargo add&lt;/code&gt; 没有。&lt;/p&gt;
+&lt;p&gt;实际上，有一大堆像这样的包，如 &lt;a href=&#34;https://lib.rs/crates/cargo-hack&#34;&gt;cargo-hack&lt;/a&gt;,&lt;a href=&#34;https://lib.rs/crates/cargo-udeps&#34;&gt;cargo-udeps&lt;/a&gt;,&lt;a href=&#34;https://lib.rs/crates/cargo-expand&#34;&gt;cargo-expand&lt;/a&gt;&amp;hellip;&lt;a href=&#34;https://lib.rs/keywords/cargo&#34;&gt;等等&lt;/a&gt;。&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>偏序</title>
@@ -12115,7 +12317,9 @@ On Java using volatiles: no.
 &lt;/blockquote&gt;
 &lt;blockquote&gt;
 &lt;p&gt;Memory coherence: a memory system is coherent if any read of a data item returns the most recently written value of that data item (what values can be returned by a read).&lt;/p&gt;
-&lt;p&gt;Memory consistency: A memory consistency model for a shared address space specifies constraints on the order in which memory operations must appear to be performed (i.e. to become visible to the processors) with respect to one another.(when a written value will be returned/seen by a read).&lt;/p&gt;</description>
+&lt;p&gt;Memory consistency: A memory consistency model for a shared address space specifies constraints on the order in which memory operations must appear to be performed (i.e. to become visible to the processors) with respect to one another.(when a written value will be returned/seen by a read).&lt;/p&gt;
+&lt;p&gt;Coherence defines the behavior of reads and writes to the same memory location, while consistency defines the behavior of reads and writes with respect to accesses to other locations.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>悲观与乐观并发控制</title>
@@ -12670,7 +12874,8 @@ On x86 (or other TSO): yes!
       <guid>https://notes.0081800.xyz/notes/20210712151942-%E9%A1%BA%E5%BA%8F%E4%B8%80%E8%87%B4%E6%80%A7/</guid>
       <description>&lt;p&gt;Leslie Lamport 1979 年的论文 &lt;a href=&#34;https://www.microsoft.com/en-us/research/publication/make-multiprocessor-computer-correctly-executes-multiprocess-programs/&#34;&gt;How to Make a Multiprocessor Computer That Correctly Executes Multiprocess Programs&lt;/a&gt; 定义：&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;The customary approach to designing and proving the correctness of multiprocess algorithms for such a computer assumes that the following condition is satisfied: the result of any execution is the same as if the operations of all the processors were executed in some sequential order, and the operations of each individual processor appear in this sequence in the order specified by its program. A multiprocessor satisfying this condition will be called sequentially consistent.&lt;/p&gt;</description>
+&lt;p&gt;The customary approach to designing and proving the correctness of multiprocess algorithms for such a computer assumes that the following condition is satisfied: the result of any execution is the same as if the operations of all the processors were executed in some sequential order, and the operations of each individual processor appear in this sequence in the order specified by its program. A multiprocessor satisfying this condition will be called sequentially consistent.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>内存一致性模型</title>
@@ -13616,40 +13821,40 @@ They represent four different purposes or functions, and require four different 
 &lt;h4 id=&#34;面向页的存储引擎-b-trees--20210606143901-b-trees-dot-md&#34;&gt;面向页的存储引擎：&lt;a href=&#34;https://notes.0081800.xyz/notes/20210606143901-b_trees/&#34;&gt;B-trees&lt;/a&gt;&lt;/h4&gt;
 &lt;h4 id=&#34;对比-lsm-tree--20210606100317-lsm-tree-dot-md--和-b-trees--20210606143901-b-trees-dot-md&#34;&gt;对比 &lt;a href=&#34;https://notes.0081800.xyz/notes/20210606100317-lsm_tree/&#34;&gt;LSM-Tree&lt;/a&gt; 和 &lt;a href=&#34;https://notes.0081800.xyz/notes/20210606143901-b_trees/&#34;&gt;B-trees&lt;/a&gt;&lt;/h4&gt;
 &lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th&gt;项目&lt;/th&gt;
-          &lt;th&gt;LSM-Tree&lt;/th&gt;
-          &lt;th&gt;B-trees&lt;/th&gt;
-          &lt;th&gt;备注&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td&gt;性能&lt;/td&gt;
-          &lt;td&gt;写入更快，吞吐更高&lt;/td&gt;
-          &lt;td&gt;读取更快&lt;/td&gt;
-          &lt;td&gt;具体场景上需要进行基准测试&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;存储&lt;/td&gt;
-          &lt;td&gt;可变大小的段，通常 nMB&lt;/td&gt;
-          &lt;td&gt;固定大小的页，传统 4KB&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;写入&lt;/td&gt;
-          &lt;td&gt;追加，写入更多不利于 SSD&lt;/td&gt;
-          &lt;td&gt;新的数据覆盖磁盘上旧的页&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;并发控制&lt;/td&gt;
-          &lt;td&gt;后台合并进行原子替换&lt;/td&gt;
-          &lt;td&gt;锁存器&lt;/td&gt;
-          &lt;td&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;项目&lt;/th&gt;
+					&lt;th&gt;LSM-Tree&lt;/th&gt;
+					&lt;th&gt;B-trees&lt;/th&gt;
+					&lt;th&gt;备注&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;性能&lt;/td&gt;
+					&lt;td&gt;写入更快，吞吐更高&lt;/td&gt;
+					&lt;td&gt;读取更快&lt;/td&gt;
+					&lt;td&gt;具体场景上需要进行基准测试&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;存储&lt;/td&gt;
+					&lt;td&gt;可变大小的段，通常 nMB&lt;/td&gt;
+					&lt;td&gt;固定大小的页，传统 4KB&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;写入&lt;/td&gt;
+					&lt;td&gt;追加，写入更多不利于 SSD&lt;/td&gt;
+					&lt;td&gt;新的数据覆盖磁盘上旧的页&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;并发控制&lt;/td&gt;
+					&lt;td&gt;后台合并进行原子替换&lt;/td&gt;
+					&lt;td&gt;锁存器&lt;/td&gt;
+					&lt;td&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;h3 id=&#34;其他索引结构&#34;&gt;其他索引结构&lt;/h3&gt;
 &lt;ul&gt;
@@ -13672,40 +13877,40 @@ They represent four different purposes or functions, and require four different 
 &lt;h3 id=&#34;分析处理-olap--20210610214521-olap-dot-md&#34;&gt;分析处理：&lt;a href=&#34;https://notes.0081800.xyz/notes/20210610214521-olap/&#34;&gt;OLAP&lt;/a&gt;&lt;/h3&gt;
 &lt;h3 id=&#34;对比&#34;&gt;对比&lt;/h3&gt;
 &lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th&gt;属性&lt;/th&gt;
-          &lt;th&gt;OLTP&lt;/th&gt;
-          &lt;th&gt;OLAP&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td&gt;主要读属性&lt;/td&gt;
-          &lt;td&gt;基于键，每次查询返回少量记录&lt;/td&gt;
-          &lt;td&gt;对于大量记录进行汇总&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;主要写属性&lt;/td&gt;
-          &lt;td&gt;随机访问，低延迟写入用户的输入&lt;/td&gt;
-          &lt;td&gt;批量导入（ETL）或事件流&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;典型使用场景&lt;/td&gt;
-          &lt;td&gt;终端用户，通过网络应用程序&lt;/td&gt;
-          &lt;td&gt;内部分析师，为决策提供支持&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;数据表征&lt;/td&gt;
-          &lt;td&gt;最新的数据状态（当前时间点）&lt;/td&gt;
-          &lt;td&gt;随着事件而变化的所有事件历史&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;数据规模&lt;/td&gt;
-          &lt;td&gt;GB 到 TB&lt;/td&gt;
-          &lt;td&gt;TB 到 PB&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;属性&lt;/th&gt;
+					&lt;th&gt;OLTP&lt;/th&gt;
+					&lt;th&gt;OLAP&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;主要读属性&lt;/td&gt;
+					&lt;td&gt;基于键，每次查询返回少量记录&lt;/td&gt;
+					&lt;td&gt;对于大量记录进行汇总&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;主要写属性&lt;/td&gt;
+					&lt;td&gt;随机访问，低延迟写入用户的输入&lt;/td&gt;
+					&lt;td&gt;批量导入（ETL）或事件流&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;典型使用场景&lt;/td&gt;
+					&lt;td&gt;终端用户，通过网络应用程序&lt;/td&gt;
+					&lt;td&gt;内部分析师，为决策提供支持&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;数据表征&lt;/td&gt;
+					&lt;td&gt;最新的数据状态（当前时间点）&lt;/td&gt;
+					&lt;td&gt;随着事件而变化的所有事件历史&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;数据规模&lt;/td&gt;
+					&lt;td&gt;GB 到 TB&lt;/td&gt;
+					&lt;td&gt;TB 到 PB&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;h3 id=&#34;数据仓库&#34;&gt;数据仓库&lt;/h3&gt;
 &lt;h3 id=&#34;星型与雪花型分析模式&#34;&gt;星型与雪花型分析模式&lt;/h3&gt;
@@ -13914,94 +14119,94 @@ They represent four different purposes or functions, and require four different 
 &lt;h2 id=&#34;元音&#34;&gt;元音&lt;/h2&gt;
 &lt;h3 id=&#34;大而圆&#34;&gt;大而圆&lt;/h3&gt;
 &lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th&gt;音标&lt;/th&gt;
-          &lt;th&gt;中文&lt;/th&gt;
-          &lt;th&gt;发音技巧&lt;/th&gt;
-          &lt;th&gt;常见单词&lt;/th&gt;
-          &lt;th&gt;拼读规则&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td&gt;/​æ​/&lt;/td&gt;
-          &lt;td&gt;爱&lt;/td&gt;
-          &lt;td&gt;张大嘴发中文的「爱」,发音短促有力。&lt;/td&gt;
-          &lt;td&gt;bag map dad sad&lt;/td&gt;
-          &lt;td&gt;a&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;/​e​/&lt;/td&gt;
-          &lt;td&gt;爱&lt;/td&gt;
-          &lt;td&gt;音同 /​æ​/ 但是嘴形要小一些。&lt;/td&gt;
-          &lt;td&gt;get let pen yes&lt;/td&gt;
-          &lt;td&gt;e&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;/​ɔː​/&lt;/td&gt;
-          &lt;td&gt;哦&lt;/td&gt;
-          &lt;td&gt;嘴巴轮圆了发音，并拖长音&lt;/td&gt;
-          &lt;td&gt;floor door store sport&lt;/td&gt;
-          &lt;td&gt;oor,ore,or&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;/​ɔ​/&lt;/td&gt;
-          &lt;td&gt;哦&lt;/td&gt;
-          &lt;td&gt;/​ɔː​/ 的短音&lt;/td&gt;
-          &lt;td&gt;lot dog hot shop&lt;/td&gt;
-          &lt;td&gt;o&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;音标&lt;/th&gt;
+					&lt;th&gt;中文&lt;/th&gt;
+					&lt;th&gt;发音技巧&lt;/th&gt;
+					&lt;th&gt;常见单词&lt;/th&gt;
+					&lt;th&gt;拼读规则&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;/​æ​/&lt;/td&gt;
+					&lt;td&gt;爱&lt;/td&gt;
+					&lt;td&gt;张大嘴发中文的「爱」,发音短促有力。&lt;/td&gt;
+					&lt;td&gt;bag map dad sad&lt;/td&gt;
+					&lt;td&gt;a&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;/​e​/&lt;/td&gt;
+					&lt;td&gt;爱&lt;/td&gt;
+					&lt;td&gt;音同 /​æ​/ 但是嘴形要小一些。&lt;/td&gt;
+					&lt;td&gt;get let pen yes&lt;/td&gt;
+					&lt;td&gt;e&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;/​ɔː​/&lt;/td&gt;
+					&lt;td&gt;哦&lt;/td&gt;
+					&lt;td&gt;嘴巴轮圆了发音，并拖长音&lt;/td&gt;
+					&lt;td&gt;floor door store sport&lt;/td&gt;
+					&lt;td&gt;oor,ore,or&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;/​ɔ​/&lt;/td&gt;
+					&lt;td&gt;哦&lt;/td&gt;
+					&lt;td&gt;/​ɔː​/ 的短音&lt;/td&gt;
+					&lt;td&gt;lot dog hot shop&lt;/td&gt;
+					&lt;td&gt;o&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;h3 id=&#34;扁扁扁&#34;&gt;扁扁扁&lt;/h3&gt;
 &lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th&gt;音标&lt;/th&gt;
-          &lt;th&gt;中文&lt;/th&gt;
-          &lt;th&gt;发音技巧&lt;/th&gt;
-          &lt;th&gt;常见单词&lt;/th&gt;
-          &lt;th&gt;拼读规则&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td&gt;/iː​/&lt;/td&gt;
-          &lt;td&gt;一&lt;/td&gt;
-          &lt;td&gt;相比一嘴要扁一些，稍稍更用力一些&lt;/td&gt;
-          &lt;td&gt;see meet he she&lt;/td&gt;
-          &lt;td&gt;ee, e&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;/​i​/&lt;/td&gt;
-          &lt;td&gt;一&lt;/td&gt;
-          &lt;td&gt;/iː​/ 短音&lt;/td&gt;
-          &lt;td&gt;happy daddy honey&lt;/td&gt;
-          &lt;td&gt;词尾的 y 或 ey&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;/​I​/&lt;/td&gt;
-          &lt;td&gt;一&lt;/td&gt;
-          &lt;td&gt;用 /​e​/ 的嘴形发 /​i​/&lt;/td&gt;
-          &lt;td&gt;this give it city&lt;/td&gt;
-          &lt;td&gt;i&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;/əː​/&lt;/td&gt;
-          &lt;td&gt;呃&lt;/td&gt;
-          &lt;td&gt;相比中文嘴要扁一些，稍稍更用力一些&lt;/td&gt;
-          &lt;td&gt;work girl dirt sir&lt;/td&gt;
-          &lt;td&gt;or, ir&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;/​ə​/&lt;/td&gt;
-          &lt;td&gt;呃&lt;/td&gt;
-          &lt;td&gt;/əː​/ 的短音&lt;/td&gt;
-          &lt;td&gt;again a father weather&lt;/td&gt;
-          &lt;td&gt;单独的 a 及词尾的 er&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;音标&lt;/th&gt;
+					&lt;th&gt;中文&lt;/th&gt;
+					&lt;th&gt;发音技巧&lt;/th&gt;
+					&lt;th&gt;常见单词&lt;/th&gt;
+					&lt;th&gt;拼读规则&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;/iː​/&lt;/td&gt;
+					&lt;td&gt;一&lt;/td&gt;
+					&lt;td&gt;相比一嘴要扁一些，稍稍更用力一些&lt;/td&gt;
+					&lt;td&gt;see meet he she&lt;/td&gt;
+					&lt;td&gt;ee, e&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;/​i​/&lt;/td&gt;
+					&lt;td&gt;一&lt;/td&gt;
+					&lt;td&gt;/iː​/ 短音&lt;/td&gt;
+					&lt;td&gt;happy daddy honey&lt;/td&gt;
+					&lt;td&gt;词尾的 y 或 ey&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;/​I​/&lt;/td&gt;
+					&lt;td&gt;一&lt;/td&gt;
+					&lt;td&gt;用 /​e​/ 的嘴形发 /​i​/&lt;/td&gt;
+					&lt;td&gt;this give it city&lt;/td&gt;
+					&lt;td&gt;i&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;/əː​/&lt;/td&gt;
+					&lt;td&gt;呃&lt;/td&gt;
+					&lt;td&gt;相比中文嘴要扁一些，稍稍更用力一些&lt;/td&gt;
+					&lt;td&gt;work girl dirt sir&lt;/td&gt;
+					&lt;td&gt;or, ir&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;/​ə​/&lt;/td&gt;
+					&lt;td&gt;呃&lt;/td&gt;
+					&lt;td&gt;/əː​/ 的短音&lt;/td&gt;
+					&lt;td&gt;again a father weather&lt;/td&gt;
+					&lt;td&gt;单独的 a 及词尾的 er&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;p&gt;需要额外注意的：&lt;/p&gt;</description>
     </item>
@@ -14642,22 +14847,22 @@ $ go mod init gitlab.17zuoye.net/vgo/go-swagger-example
 所以为了解决这个问题，我把所有 swagger 相关的定义都放在同一个包下来避免相同名字的结构体。&lt;/p&gt;
 &lt;p&gt;创建 &lt;code&gt;swagger/swagger.go&lt;/code&gt; 填充如下内容：&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-go&#34; data-lang=&#34;go&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;// Package swagger defines API documentation.&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;//
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;// Swagger 演示后端接口&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;//
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;//    Schemes: http&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;//&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;// Swagger 演示后端接口&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;//&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;//    Schemes: http&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;//    Host: 10.200.242.35:8080&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;//    BasePath: /api/&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;//    Version: 0.1.0&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;//    Contact: 王会&amp;lt;hui.wang.a@17zuoye.com&amp;gt;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;//
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;//    Consumes:&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;//&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;//    Consumes:&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;//    - application/json&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;//
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;//    Produces:&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;//&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;//    Produces:&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;//    - application/vnd.17zuoye.v1+json&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;//
-&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;// swagger:meta&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;//&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;// swagger:meta&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;package&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;swagger&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;上面文件通过注释来定义了一些接口相关的信息，包括：&lt;/p&gt;</description>
     </item>
@@ -14745,186 +14950,186 @@ $ go mod init gitlab.17zuoye.net/vgo/go-swagger-example
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;所有以 ‘.’ 开头额行都是指导汇编器和链接器工作额伪指令。&lt;/p&gt;
 &lt;h2 id=&#34;数据格式&#34;&gt;数据格式&lt;/h2&gt;
 &lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th&gt;C 声明&lt;/th&gt;
-          &lt;th&gt;Intel 数据类型&lt;/th&gt;
-          &lt;th&gt;汇编代码后缀&lt;/th&gt;
-          &lt;th&gt;大小（字节）&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td&gt;char&lt;/td&gt;
-          &lt;td&gt;字节&lt;/td&gt;
-          &lt;td&gt;b&lt;/td&gt;
-          &lt;td&gt;1&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;short&lt;/td&gt;
-          &lt;td&gt;字&lt;/td&gt;
-          &lt;td&gt;w&lt;/td&gt;
-          &lt;td&gt;2&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;int&lt;/td&gt;
-          &lt;td&gt;双字&lt;/td&gt;
-          &lt;td&gt;l&lt;/td&gt;
-          &lt;td&gt;4&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;long&lt;/td&gt;
-          &lt;td&gt;四字&lt;/td&gt;
-          &lt;td&gt;q&lt;/td&gt;
-          &lt;td&gt;8&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;char*&lt;/td&gt;
-          &lt;td&gt;四字&lt;/td&gt;
-          &lt;td&gt;q&lt;/td&gt;
-          &lt;td&gt;8&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;float&lt;/td&gt;
-          &lt;td&gt;单精度&lt;/td&gt;
-          &lt;td&gt;l&lt;/td&gt;
-          &lt;td&gt;4&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;double&lt;/td&gt;
-          &lt;td&gt;双精度&lt;/td&gt;
-          &lt;td&gt;q&lt;/td&gt;
-          &lt;td&gt;8&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;C 声明&lt;/th&gt;
+					&lt;th&gt;Intel 数据类型&lt;/th&gt;
+					&lt;th&gt;汇编代码后缀&lt;/th&gt;
+					&lt;th&gt;大小（字节）&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;char&lt;/td&gt;
+					&lt;td&gt;字节&lt;/td&gt;
+					&lt;td&gt;b&lt;/td&gt;
+					&lt;td&gt;1&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;short&lt;/td&gt;
+					&lt;td&gt;字&lt;/td&gt;
+					&lt;td&gt;w&lt;/td&gt;
+					&lt;td&gt;2&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;int&lt;/td&gt;
+					&lt;td&gt;双字&lt;/td&gt;
+					&lt;td&gt;l&lt;/td&gt;
+					&lt;td&gt;4&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;long&lt;/td&gt;
+					&lt;td&gt;四字&lt;/td&gt;
+					&lt;td&gt;q&lt;/td&gt;
+					&lt;td&gt;8&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;char*&lt;/td&gt;
+					&lt;td&gt;四字&lt;/td&gt;
+					&lt;td&gt;q&lt;/td&gt;
+					&lt;td&gt;8&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;float&lt;/td&gt;
+					&lt;td&gt;单精度&lt;/td&gt;
+					&lt;td&gt;l&lt;/td&gt;
+					&lt;td&gt;4&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;double&lt;/td&gt;
+					&lt;td&gt;双精度&lt;/td&gt;
+					&lt;td&gt;q&lt;/td&gt;
+					&lt;td&gt;8&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;h2 id=&#34;访问信息&#34;&gt;访问信息&lt;/h2&gt;
 &lt;h3 id=&#34;寄存器&#34;&gt;寄存器&lt;/h3&gt;
 &lt;p&gt;一个 x86-64 的中央处理单元（CPU）包含一组 16 个存储 64 位值的 &lt;code&gt;通用目的寄存器&lt;/code&gt; 。&lt;/p&gt;
 &lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th&gt;四字&lt;/th&gt;
-          &lt;th&gt;双字&lt;/th&gt;
-          &lt;th&gt;字&lt;/th&gt;
-          &lt;th&gt;字节&lt;/th&gt;
-          &lt;th&gt;用途&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td&gt;%rax&lt;/td&gt;
-          &lt;td&gt;%eax&lt;/td&gt;
-          &lt;td&gt;%ax&lt;/td&gt;
-          &lt;td&gt;%al&lt;/td&gt;
-          &lt;td&gt;返回值&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;%rbx&lt;/td&gt;
-          &lt;td&gt;%ebx&lt;/td&gt;
-          &lt;td&gt;%bx&lt;/td&gt;
-          &lt;td&gt;%bl&lt;/td&gt;
-          &lt;td&gt;被调用者保存&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;%rcx&lt;/td&gt;
-          &lt;td&gt;%ecx&lt;/td&gt;
-          &lt;td&gt;%cx&lt;/td&gt;
-          &lt;td&gt;%cl&lt;/td&gt;
-          &lt;td&gt;第四个参数&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;%rdx&lt;/td&gt;
-          &lt;td&gt;%edx&lt;/td&gt;
-          &lt;td&gt;%dx&lt;/td&gt;
-          &lt;td&gt;%dl&lt;/td&gt;
-          &lt;td&gt;第三个参数&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;%rsi&lt;/td&gt;
-          &lt;td&gt;%esi&lt;/td&gt;
-          &lt;td&gt;%si&lt;/td&gt;
-          &lt;td&gt;%sil&lt;/td&gt;
-          &lt;td&gt;第二个参数&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;%rdi&lt;/td&gt;
-          &lt;td&gt;%edi&lt;/td&gt;
-          &lt;td&gt;%di&lt;/td&gt;
-          &lt;td&gt;%dil&lt;/td&gt;
-          &lt;td&gt;第一个参数&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;%rbp&lt;/td&gt;
-          &lt;td&gt;%ebp&lt;/td&gt;
-          &lt;td&gt;%bp&lt;/td&gt;
-          &lt;td&gt;%bpl&lt;/td&gt;
-          &lt;td&gt;被调用者保存&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;%rsp&lt;/td&gt;
-          &lt;td&gt;%esp&lt;/td&gt;
-          &lt;td&gt;%sp&lt;/td&gt;
-          &lt;td&gt;%spl&lt;/td&gt;
-          &lt;td&gt;栈指针&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;%r8&lt;/td&gt;
-          &lt;td&gt;%r8d&lt;/td&gt;
-          &lt;td&gt;%r8w&lt;/td&gt;
-          &lt;td&gt;%r8b&lt;/td&gt;
-          &lt;td&gt;第五个参数&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;%r9&lt;/td&gt;
-          &lt;td&gt;%r9d&lt;/td&gt;
-          &lt;td&gt;%r9w&lt;/td&gt;
-          &lt;td&gt;%r9b&lt;/td&gt;
-          &lt;td&gt;第六个参数&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;%r10&lt;/td&gt;
-          &lt;td&gt;%r10d&lt;/td&gt;
-          &lt;td&gt;%r10w&lt;/td&gt;
-          &lt;td&gt;%r10b&lt;/td&gt;
-          &lt;td&gt;调用者保存&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;%r11&lt;/td&gt;
-          &lt;td&gt;%r11d&lt;/td&gt;
-          &lt;td&gt;%r11w&lt;/td&gt;
-          &lt;td&gt;%r11b&lt;/td&gt;
-          &lt;td&gt;调用者保存&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;%r12&lt;/td&gt;
-          &lt;td&gt;%r12d&lt;/td&gt;
-          &lt;td&gt;%r12w&lt;/td&gt;
-          &lt;td&gt;%r11b&lt;/td&gt;
-          &lt;td&gt;被调用者保存&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;%r13&lt;/td&gt;
-          &lt;td&gt;%r13d&lt;/td&gt;
-          &lt;td&gt;%r13w&lt;/td&gt;
-          &lt;td&gt;%r13b&lt;/td&gt;
-          &lt;td&gt;被调用者保存&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;%r14&lt;/td&gt;
-          &lt;td&gt;%r14d&lt;/td&gt;
-          &lt;td&gt;%r14w&lt;/td&gt;
-          &lt;td&gt;%r14&lt;/td&gt;
-          &lt;td&gt;被调用者保存&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;%r15&lt;/td&gt;
-          &lt;td&gt;%r15d&lt;/td&gt;
-          &lt;td&gt;%r15w&lt;/td&gt;
-          &lt;td&gt;%r15&lt;/td&gt;
-          &lt;td&gt;被调用者保存&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;四字&lt;/th&gt;
+					&lt;th&gt;双字&lt;/th&gt;
+					&lt;th&gt;字&lt;/th&gt;
+					&lt;th&gt;字节&lt;/th&gt;
+					&lt;th&gt;用途&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;%rax&lt;/td&gt;
+					&lt;td&gt;%eax&lt;/td&gt;
+					&lt;td&gt;%ax&lt;/td&gt;
+					&lt;td&gt;%al&lt;/td&gt;
+					&lt;td&gt;返回值&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;%rbx&lt;/td&gt;
+					&lt;td&gt;%ebx&lt;/td&gt;
+					&lt;td&gt;%bx&lt;/td&gt;
+					&lt;td&gt;%bl&lt;/td&gt;
+					&lt;td&gt;被调用者保存&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;%rcx&lt;/td&gt;
+					&lt;td&gt;%ecx&lt;/td&gt;
+					&lt;td&gt;%cx&lt;/td&gt;
+					&lt;td&gt;%cl&lt;/td&gt;
+					&lt;td&gt;第四个参数&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;%rdx&lt;/td&gt;
+					&lt;td&gt;%edx&lt;/td&gt;
+					&lt;td&gt;%dx&lt;/td&gt;
+					&lt;td&gt;%dl&lt;/td&gt;
+					&lt;td&gt;第三个参数&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;%rsi&lt;/td&gt;
+					&lt;td&gt;%esi&lt;/td&gt;
+					&lt;td&gt;%si&lt;/td&gt;
+					&lt;td&gt;%sil&lt;/td&gt;
+					&lt;td&gt;第二个参数&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;%rdi&lt;/td&gt;
+					&lt;td&gt;%edi&lt;/td&gt;
+					&lt;td&gt;%di&lt;/td&gt;
+					&lt;td&gt;%dil&lt;/td&gt;
+					&lt;td&gt;第一个参数&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;%rbp&lt;/td&gt;
+					&lt;td&gt;%ebp&lt;/td&gt;
+					&lt;td&gt;%bp&lt;/td&gt;
+					&lt;td&gt;%bpl&lt;/td&gt;
+					&lt;td&gt;被调用者保存&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;%rsp&lt;/td&gt;
+					&lt;td&gt;%esp&lt;/td&gt;
+					&lt;td&gt;%sp&lt;/td&gt;
+					&lt;td&gt;%spl&lt;/td&gt;
+					&lt;td&gt;栈指针&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;%r8&lt;/td&gt;
+					&lt;td&gt;%r8d&lt;/td&gt;
+					&lt;td&gt;%r8w&lt;/td&gt;
+					&lt;td&gt;%r8b&lt;/td&gt;
+					&lt;td&gt;第五个参数&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;%r9&lt;/td&gt;
+					&lt;td&gt;%r9d&lt;/td&gt;
+					&lt;td&gt;%r9w&lt;/td&gt;
+					&lt;td&gt;%r9b&lt;/td&gt;
+					&lt;td&gt;第六个参数&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;%r10&lt;/td&gt;
+					&lt;td&gt;%r10d&lt;/td&gt;
+					&lt;td&gt;%r10w&lt;/td&gt;
+					&lt;td&gt;%r10b&lt;/td&gt;
+					&lt;td&gt;调用者保存&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;%r11&lt;/td&gt;
+					&lt;td&gt;%r11d&lt;/td&gt;
+					&lt;td&gt;%r11w&lt;/td&gt;
+					&lt;td&gt;%r11b&lt;/td&gt;
+					&lt;td&gt;调用者保存&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;%r12&lt;/td&gt;
+					&lt;td&gt;%r12d&lt;/td&gt;
+					&lt;td&gt;%r12w&lt;/td&gt;
+					&lt;td&gt;%r11b&lt;/td&gt;
+					&lt;td&gt;被调用者保存&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;%r13&lt;/td&gt;
+					&lt;td&gt;%r13d&lt;/td&gt;
+					&lt;td&gt;%r13w&lt;/td&gt;
+					&lt;td&gt;%r13b&lt;/td&gt;
+					&lt;td&gt;被调用者保存&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;%r14&lt;/td&gt;
+					&lt;td&gt;%r14d&lt;/td&gt;
+					&lt;td&gt;%r14w&lt;/td&gt;
+					&lt;td&gt;%r14&lt;/td&gt;
+					&lt;td&gt;被调用者保存&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;%r15&lt;/td&gt;
+					&lt;td&gt;%r15d&lt;/td&gt;
+					&lt;td&gt;%r15w&lt;/td&gt;
+					&lt;td&gt;%r15&lt;/td&gt;
+					&lt;td&gt;被调用者保存&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;p&gt;相关规则：&lt;/p&gt;</description>
     </item>
@@ -15365,7 +15570,22 @@ $ go mod init gitlab.17zuoye.net/vgo/go-swagger-example
 &lt;li&gt;通过 &lt;code&gt;trait bound&lt;/code&gt; ： &lt;code&gt;fn notify&amp;lt;T: TraitName&amp;gt; (item: T)&lt;/code&gt; ，用于更复杂的场景，比如多个参数用于减少代码
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;可以通过 &lt;code&gt;+&lt;/code&gt; 连接： &lt;code&gt;fn notify(T: TraitName + Display) (item: T)&lt;/code&gt;&lt;/p&gt;</description>
+&lt;p&gt;可以通过 &lt;code&gt;+&lt;/code&gt; 连接： &lt;code&gt;fn notify(T: TraitName + Display) (item: T)&lt;/code&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;可以通过 &lt;code&gt;where&lt;/code&gt; 子句&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-rust&#34; data-lang=&#34;rust&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;fn&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;some_function&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt;T: &lt;span style=&#34;color:#a6e22e&#34;&gt;Display&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;+&lt;/span&gt; Clone, U: Clone &lt;span style=&#34;color:#f92672&#34;&gt;+&lt;/span&gt; Debug&lt;span style=&#34;color:#f92672&#34;&gt;&amp;gt;&lt;/span&gt;(t: &lt;span style=&#34;color:#a6e22e&#34;&gt;T&lt;/span&gt;, u: &lt;span style=&#34;color:#a6e22e&#34;&gt;U&lt;/span&gt;) -&amp;gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;i32&lt;/span&gt; {
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;// vs
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;fn&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;some_function&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt;T, U&lt;span style=&#34;color:#f92672&#34;&gt;&amp;gt;&lt;/span&gt;(t: &lt;span style=&#34;color:#a6e22e&#34;&gt;T&lt;/span&gt;, u: &lt;span style=&#34;color:#a6e22e&#34;&gt;U&lt;/span&gt;) -&amp;gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;i32&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;where&lt;/span&gt; T: &lt;span style=&#34;color:#a6e22e&#34;&gt;Display&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;+&lt;/span&gt; Clone,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;			U: Clone &lt;span style=&#34;color:#f92672&#34;&gt;+&lt;/span&gt; Debug
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;{
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     <item>
       <title>错误处理</title>
@@ -15518,7 +15738,9 @@ $ go mod init gitlab.17zuoye.net/vgo/go-swagger-example
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;	 &lt;span style=&#34;color:#75715e&#34;&gt;// 相对路径
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;	 sound::instrument::woodwind::clarinet();
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;上面例子 &lt;code&gt;sound&lt;/code&gt; 模块并非公开，但是由于 &lt;code&gt;main&lt;/code&gt; 和 &lt;code&gt;sound&lt;/code&gt; 定义在同一模块下，所以允许在 &lt;code&gt;main&lt;/code&gt; 中引用 &lt;code&gt;sound&lt;/code&gt; 。&lt;/p&gt;</description>
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;上面例子 &lt;code&gt;sound&lt;/code&gt; 模块并非公开，但是由于 &lt;code&gt;main&lt;/code&gt; 和 &lt;code&gt;sound&lt;/code&gt; 定义在同一模块下，所以允许在 &lt;code&gt;main&lt;/code&gt; 中引用 &lt;code&gt;sound&lt;/code&gt; 。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     <item>
       <title>模式匹配</title>
@@ -15624,7 +15846,20 @@ $ go mod init gitlab.17zuoye.net/vgo/go-swagger-example
 &lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;m.call();
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;code&gt;Option&lt;/code&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;code&gt;Option&lt;/code&gt;&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-rust&#34; data-lang=&#34;rust&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;enum&lt;/span&gt; Option&lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt;T&lt;span style=&#34;color:#f92672&#34;&gt;&amp;gt;&lt;/span&gt; {
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;	Some(T),
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;	None,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;由于 &lt;code&gt;Option&lt;/code&gt; 很重要，所以已经在 &lt;code&gt;prelude&lt;/code&gt; 包含，也就是说无需使用 &lt;code&gt;Option::&lt;/code&gt; 前缀就可以直接使用 &lt;code&gt;Some&lt;/code&gt; 和 &lt;code&gt;None&lt;/code&gt;&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-rust&#34; data-lang=&#34;rust&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;let&lt;/span&gt; some_number &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; Some(&lt;span style=&#34;color:#ae81ff&#34;&gt;5&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;let&lt;/span&gt; some_number: Option&lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;i32&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;&amp;gt;&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; Some(&lt;span style=&#34;color:#ae81ff&#34;&gt;5&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;let&lt;/span&gt; some_number: Option&lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;i32&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;&amp;gt;&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; Option&lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;i32&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;&amp;gt;&lt;/span&gt;::Some(&lt;span style=&#34;color:#ae81ff&#34;&gt;5&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;let&lt;/span&gt; some_number: Option&lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;i32&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;&amp;gt;&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; None;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;let&lt;/span&gt; some_number: Option&lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;i32&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;&amp;gt;&lt;/span&gt; &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; Option::None;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     <item>
       <title>结构体</title>
@@ -15969,38 +16204,38 @@ $ go mod init gitlab.17zuoye.net/vgo/go-swagger-example
 &lt;/ul&gt;
 &lt;p&gt;对比&lt;/p&gt;
 &lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th&gt;时间&lt;/th&gt;
-          &lt;th&gt;项目&lt;/th&gt;
-          &lt;th&gt;活跃开发&lt;/th&gt;
-          &lt;th&gt;贡献人数&lt;/th&gt;
-          &lt;th&gt;提交数量&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td&gt;2021-08-28&lt;/td&gt;
-          &lt;td&gt;venv-pack&lt;/td&gt;
-          &lt;td&gt;否&lt;/td&gt;
-          &lt;td&gt;2&lt;/td&gt;
-          &lt;td&gt;30&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;&lt;/td&gt;
-          &lt;td&gt;conda-pack&lt;/td&gt;
-          &lt;td&gt;是&lt;/td&gt;
-          &lt;td&gt;15&lt;/td&gt;
-          &lt;td&gt;246&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td&gt;&lt;/td&gt;
-          &lt;td&gt;pex&lt;/td&gt;
-          &lt;td&gt;是&lt;/td&gt;
-          &lt;td&gt;87&lt;/td&gt;
-          &lt;td&gt;940&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;时间&lt;/th&gt;
+					&lt;th&gt;项目&lt;/th&gt;
+					&lt;th&gt;活跃开发&lt;/th&gt;
+					&lt;th&gt;贡献人数&lt;/th&gt;
+					&lt;th&gt;提交数量&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;2021-08-28&lt;/td&gt;
+					&lt;td&gt;venv-pack&lt;/td&gt;
+					&lt;td&gt;否&lt;/td&gt;
+					&lt;td&gt;2&lt;/td&gt;
+					&lt;td&gt;30&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;&lt;/td&gt;
+					&lt;td&gt;conda-pack&lt;/td&gt;
+					&lt;td&gt;是&lt;/td&gt;
+					&lt;td&gt;15&lt;/td&gt;
+					&lt;td&gt;246&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td&gt;&lt;/td&gt;
+					&lt;td&gt;pex&lt;/td&gt;
+					&lt;td&gt;是&lt;/td&gt;
+					&lt;td&gt;87&lt;/td&gt;
+					&lt;td&gt;940&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;h2 id=&#34;ipython&#34;&gt;IPython&lt;/h2&gt;
 &lt;h3 id=&#34;ein&#34;&gt;EIN&lt;/h3&gt;
@@ -16345,7 +16580,33 @@ plt.plot(x, numpy.sin(x))
 市场反弹小盘成长股与稳定增长股开始杀跌。&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;耦合性：大盘底出现时次新股出现底部的概率大，老股形成底部可能需要好几年 &amp;ndash; P56&lt;/p&gt;</description>
+&lt;p&gt;耦合性：大盘底出现时次新股出现底部的概率大，老股形成底部可能需要好几年 &amp;ndash; P56&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;容错寻底&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;容错：底部是一个区间，20%～30%&lt;/p&gt;
+&lt;p&gt;降低触底难度，加大触底区间，预测底部区间。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;市场长期下跌导致困境好企出现底部&lt;/p&gt;
+&lt;p&gt;反转财务标志出现也可能出现底部。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;次新股同步大盘好预测底部&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;根据市净率作为估值依据&lt;/p&gt;
+&lt;p&gt;多种情况（P61）：&lt;/p&gt;
+&lt;p&gt;次新股 1.5 ～ 2 形成极限底部。
+老股 0.5 ～ 1.5。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     <item>
       <title>C/C&#43;&#43;</title>
@@ -16413,7 +16674,9 @@ plt.plot(x, numpy.sin(x))
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;高效&lt;/p&gt;
-&lt;p&gt;并且采用统一的日志格式，可以方便的使用 &lt;a href=&#34;http://man7.org/linux/man-pages/man2/sendfile.2.html&#34;&gt;sendfile&lt;/a&gt; 避免字节拷贝以在各个组件之间高效的交换日志文件&lt;/p&gt;</description>
+&lt;p&gt;并且采用统一的日志格式，可以方便的使用 &lt;a href=&#34;http://man7.org/linux/man-pages/man2/sendfile.2.html&#34;&gt;sendfile&lt;/a&gt; 避免字节拷贝以在各个组件之间高效的交换日志文件&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     <item>
       <title>LeetCode</title>
@@ -16548,7 +16811,43 @@ plt.plot(x, numpy.sin(x))
 &lt;p&gt;假设找零 15：&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;若优先使用 5 元硬币 \(cost = f(10) + 1 = 2 + 1 = 3\)&lt;/p&gt;</description>
+&lt;p&gt;若优先使用 5 元硬币 \(cost = f(10) + 1 = 2 + 1 = 3\)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;使用 5 元： \(f(10)=f(5) + 1\)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;\(f(5)=1\)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;使用 3 元： \(f(10)=f(7) + 1\)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;\(f(7)=f(4) + 1 = 2 + 1 = 3\)
+&lt;ul&gt;
+&lt;li&gt;\(f(4)= 1 + 1\)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;若优先使用 3 元硬币 \(cost = f(12) + 1 = 4 + 1 = 5\)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;\(f(12)=f(7) + 1\) &amp;ndash; 上面已经算出 \(f(7)=3\)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;若优先使用 1 元硬币 \(cost = f(14) + 1\)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;\(f(14)=f(13)+1\)
+&lt;ul&gt;
+&lt;li&gt;\(f(13)=f(12) + 1 = 4 + 5\)     (上面已经算出 \(f(12)=4\)）&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
     <item>
       <title>大数据</title>
@@ -16823,7 +17122,11 @@ service smtp-587
 }
 &lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;本机修改 hosts&lt;/p&gt;</description>
+&lt;p&gt;本机修改 hosts&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-shell&#34; data-lang=&#34;shell&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;echo &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;45.115.36.35 smtp.gmail.com&amp;#39;&lt;/span&gt; | sudo tee -a /etc/hosts
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;echo &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;45.115.36.35 imap.gmail.com&amp;#39;&lt;/span&gt; | sudo tee -a /etc/hosts
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ol&gt;</description>
     </item>
     <item>
       <title>股市相关概念</title>
@@ -17629,30 +17932,30 @@ Wikipedia: &lt;a href=&#34;https://zh.wikipedia.org/zh-hans/%E5%B8%82%E9%94%80%E
 &lt;p&gt;字符串 &amp;ldquo;abcabcbb&amp;rdquo;&lt;/p&gt;
 &lt;p&gt;根据索引有如下关系&lt;/p&gt;
 &lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th&gt;a&lt;/th&gt;
-          &lt;th&gt;b&lt;/th&gt;
-          &lt;th&gt;c&lt;/th&gt;
-          &lt;th&gt;a&lt;/th&gt;
-          &lt;th&gt;b&lt;/th&gt;
-          &lt;th&gt;c&lt;/th&gt;
-          &lt;th&gt;b&lt;/th&gt;
-          &lt;th&gt;b&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td&gt;0&lt;/td&gt;
-          &lt;td&gt;1&lt;/td&gt;
-          &lt;td&gt;2&lt;/td&gt;
-          &lt;td&gt;3&lt;/td&gt;
-          &lt;td&gt;4&lt;/td&gt;
-          &lt;td&gt;5&lt;/td&gt;
-          &lt;td&gt;6&lt;/td&gt;
-          &lt;td&gt;7&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th&gt;a&lt;/th&gt;
+					&lt;th&gt;b&lt;/th&gt;
+					&lt;th&gt;c&lt;/th&gt;
+					&lt;th&gt;a&lt;/th&gt;
+					&lt;th&gt;b&lt;/th&gt;
+					&lt;th&gt;c&lt;/th&gt;
+					&lt;th&gt;b&lt;/th&gt;
+					&lt;th&gt;b&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td&gt;0&lt;/td&gt;
+					&lt;td&gt;1&lt;/td&gt;
+					&lt;td&gt;2&lt;/td&gt;
+					&lt;td&gt;3&lt;/td&gt;
+					&lt;td&gt;4&lt;/td&gt;
+					&lt;td&gt;5&lt;/td&gt;
+					&lt;td&gt;6&lt;/td&gt;
+					&lt;td&gt;7&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;ol&gt;
 &lt;li&gt;\(f(0,1)=f(0,0) + 1\)&lt;/li&gt;

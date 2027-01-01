@@ -15,7 +15,24 @@ When you submit a transaction on a shard, a validator will be responsible for ad
 
 
 Attestation
-If a validator isn&rsquo;t chosen to propose a new shard block, they&rsquo;ll have to attest to another validator&rsquo;s proposal and confirm that everything looks as it should. It&rsquo;s the attestation that is recorded in the beacon chain rather than the transaction itself.">
+If a validator isn&rsquo;t chosen to propose a new shard block, they&rsquo;ll have to attest to another validator&rsquo;s proposal and confirm that everything looks as it should. It&rsquo;s the attestation that is recorded in the beacon chain rather than the transaction itself.
+
+At least 128 validators are required to attest to each shard block – this is known as a &ldquo;committee.&rdquo;
+The committee has a time-frame in which to propose and validate a shard block. This is known as a &ldquo;slot.&rdquo;
+
+Only one valid block is created per slot, and there are 32 slots in an &ldquo;epoch.&rdquo; After each epoch, the committee is disbanded and reformed with different, random participants. This helps keep shards safe from committees of bad actors.
+
+
+Crosslinks
+Once a new shard block proposal has enough attestations, a &ldquo;crosslink&rdquo; is created which confirms the inclusion of the block and your transaction in the beacon chain.
+Once there&rsquo;s a crosslink, the validator who proposed the block gets their reward.
+
+
+Finality
+In distributed networks, a transaction has &ldquo;finality&rdquo; when it&rsquo;s part of a block that can&rsquo;t change.
+To do this in proof-of-stake, Casper, a finality protocol, gets validators to agree on the state of a block at certain checkpoints. So long as 2/3 of the validators agree, the block is finalised. Validators will lose their entire stake if they try and revert this later on via a 51% attack.
+
+">
 <meta name="author" content="Gray King">
 <link rel="canonical" href="https://notes.0081800.xyz/notes/20220104082123-how_does_ehtereum_s_proof_of_stake_work/">
 <link crossorigin="anonymous" href="/assets/css/stylesheet.cd9298b33628769aa1bc1acebbbfd7aa11ce81dfe03484d479e1907760249a1d.css" integrity="sha256-zZKYszYodpqhvBrOu7/XqhHOgd/gNITUeeGQd2Akmh0=" rel="preload stylesheet" as="style">
@@ -77,7 +94,14 @@ If a validator isn&rsquo;t chosen to propose a new shard block, they&rsquo;ll ha
   <meta property="og:title" content="How does Ethereum&#39;s proof-of-stake work?">
   <meta property="og:description" content="tags: Ethereum,Proof-of-stake source: https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/#how-does-pos-work When you submit a transaction on a shard, a validator will be responsible for adding your transaction to a shard block. Validators are algorithmically chosen by Ethereum: The Beacon Chain to propose new blocks.
 Attestation
-If a validator isn’t chosen to propose a new shard block, they’ll have to attest to another validator’s proposal and confirm that everything looks as it should. It’s the attestation that is recorded in the beacon chain rather than the transaction itself.">
+If a validator isn’t chosen to propose a new shard block, they’ll have to attest to another validator’s proposal and confirm that everything looks as it should. It’s the attestation that is recorded in the beacon chain rather than the transaction itself.
+At least 128 validators are required to attest to each shard block – this is known as a “committee.” The committee has a time-frame in which to propose and validate a shard block. This is known as a “slot.” Only one valid block is created per slot, and there are 32 slots in an “epoch.” After each epoch, the committee is disbanded and reformed with different, random participants. This helps keep shards safe from committees of bad actors.
+Crosslinks
+Once a new shard block proposal has enough attestations, a “crosslink” is created which confirms the inclusion of the block and your transaction in the beacon chain.
+Once there’s a crosslink, the validator who proposed the block gets their reward.
+Finality
+In distributed networks, a transaction has “finality” when it’s part of a block that can’t change.
+To do this in proof-of-stake, Casper, a finality protocol, gets validators to agree on the state of a block at certain checkpoints. So long as 2/3 of the validators agree, the block is finalised. Validators will lose their entire stake if they try and revert this later on via a 51% attack.">
   <meta property="og:locale" content="zh_cn">
   <meta property="og:type" content="article">
     <meta property="article:section" content="notes">
@@ -88,7 +112,14 @@ If a validator isn’t chosen to propose a new shard block, they’ll have to at
   <meta name="twitter:title" content="How does Ethereum&#39;s proof-of-stake work?">
   <meta name="twitter:description" content="tags: Ethereum,Proof-of-stake source: https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/#how-does-pos-work When you submit a transaction on a shard, a validator will be responsible for adding your transaction to a shard block. Validators are algorithmically chosen by Ethereum: The Beacon Chain to propose new blocks.
 Attestation
-If a validator isn’t chosen to propose a new shard block, they’ll have to attest to another validator’s proposal and confirm that everything looks as it should. It’s the attestation that is recorded in the beacon chain rather than the transaction itself.">
+If a validator isn’t chosen to propose a new shard block, they’ll have to attest to another validator’s proposal and confirm that everything looks as it should. It’s the attestation that is recorded in the beacon chain rather than the transaction itself.
+At least 128 validators are required to attest to each shard block – this is known as a “committee.” The committee has a time-frame in which to propose and validate a shard block. This is known as a “slot.” Only one valid block is created per slot, and there are 32 slots in an “epoch.” After each epoch, the committee is disbanded and reformed with different, random participants. This helps keep shards safe from committees of bad actors.
+Crosslinks
+Once a new shard block proposal has enough attestations, a “crosslink” is created which confirms the inclusion of the block and your transaction in the beacon chain.
+Once there’s a crosslink, the validator who proposed the block gets their reward.
+Finality
+In distributed networks, a transaction has “finality” when it’s part of a block that can’t change.
+To do this in proof-of-stake, Casper, a finality protocol, gets validators to agree on the state of a block at certain checkpoints. So long as 2/3 of the validators agree, the block is finalised. Validators will lose their entire stake if they try and revert this later on via a 51% attack.">
 
 
 <script type="application/ld+json">
@@ -117,7 +148,7 @@ If a validator isn’t chosen to propose a new shard block, they’ll have to at
   "@type": "BlogPosting",
   "headline": "How does Ethereum's proof-of-stake work?",
   "name": "How does Ethereum\u0027s proof-of-stake work?",
-  "description": " tags: Ethereum,Proof-of-stake source: https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/#how-does-pos-work When you submit a transaction on a shard, a validator will be responsible for adding your transaction to a shard block. Validators are algorithmically chosen by Ethereum: The Beacon Chain to propose new blocks.\nAttestation\nIf a validator isn\u0026rsquo;t chosen to propose a new shard block, they\u0026rsquo;ll have to attest to another validator\u0026rsquo;s proposal and confirm that everything looks as it should. It\u0026rsquo;s the attestation that is recorded in the beacon chain rather than the transaction itself.\n",
+  "description": " tags: Ethereum,Proof-of-stake source: https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/#how-does-pos-work When you submit a transaction on a shard, a validator will be responsible for adding your transaction to a shard block. Validators are algorithmically chosen by Ethereum: The Beacon Chain to propose new blocks.\nAttestation\nIf a validator isn\u0026rsquo;t chosen to propose a new shard block, they\u0026rsquo;ll have to attest to another validator\u0026rsquo;s proposal and confirm that everything looks as it should. It\u0026rsquo;s the attestation that is recorded in the beacon chain rather than the transaction itself.\nAt least 128 validators are required to attest to each shard block – this is known as a \u0026ldquo;committee.\u0026rdquo; The committee has a time-frame in which to propose and validate a shard block. This is known as a \u0026ldquo;slot.\u0026rdquo; Only one valid block is created per slot, and there are 32 slots in an \u0026ldquo;epoch.\u0026rdquo; After each epoch, the committee is disbanded and reformed with different, random participants. This helps keep shards safe from committees of bad actors.\nCrosslinks\nOnce a new shard block proposal has enough attestations, a \u0026ldquo;crosslink\u0026rdquo; is created which confirms the inclusion of the block and your transaction in the beacon chain.\nOnce there\u0026rsquo;s a crosslink, the validator who proposed the block gets their reward.\nFinality\nIn distributed networks, a transaction has \u0026ldquo;finality\u0026rdquo; when it\u0026rsquo;s part of a block that can\u0026rsquo;t change.\nTo do this in proof-of-stake, Casper, a finality protocol, gets validators to agree on the state of a block at certain checkpoints. So long as 2/3 of the validators agree, the block is finalised. Validators will lose their entire stake if they try and revert this later on via a 51% attack.\n",
   "keywords": [
     
   ],
@@ -1989,7 +2020,7 @@ If a validator isn’t chosen to propose a new shard block, they’ll have to at
     </main>
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
+        <span>&copy; 2027 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
 
     
     

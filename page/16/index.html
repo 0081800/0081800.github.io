@@ -1,8 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" dir="auto" data-theme="auto">
 
-<head>
-	<meta name="generator" content="Hugo 0.160.1"><meta charset="utf-8">
+<head><meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
@@ -89,6 +88,7 @@
   ]
 }
 </script>
+	<meta name="generator" content="Hugo 0.169.0">
 </head>
 <body class="list" id="top">
     <header class="header">
@@ -193,6 +193,15 @@
 差异性
 大盘下跌蓝筹股先跌到位，大盘下跌过程中小盘成长股与稳定增长股少许跟跌或逆市上扬。 市场反弹小盘成长股与稳定增长股开始杀跌。
 耦合性：大盘底出现时次新股出现底部的概率大，老股形成底部可能需要好几年 – P56
+容错寻底
+容错：底部是一个区间，20%～30%
+降低触底难度，加大触底区间，预测底部区间。
+市场长期下跌导致困境好企出现底部
+反转财务标志出现也可能出现底部。
+次新股同步大盘好预测底部
+根据市净率作为估值依据
+多种情况（P61）：
+次新股 1.5 ～ 2 形成极限底部。 老股 0.5 ～ 1.5。
 ...</p>
   </div>
   <footer class="entry-footer">
@@ -292,7 +301,11 @@ ZONE_DMA 开始 16MB 内存，供 ISA 设备使用 ZONE_NORMAL 16MB - 896MB，�
 检查是否满足上面提到的两个特性：
 无后效性：对于 \(n\)，一旦 \(f(n)\) 确定，以后只关心 \(f(n)\) 的值，不关心怎么计算的； 最优子结构：对于 \(n\)，只要 \(n - 1\) \(n - 3\) \(n - 5\) 能是最优解，那么就能计算出 n; 推导过程 假设找零 15：
 若优先使用 5 元硬币 \(cost = f(10) &#43; 1 = 2 &#43; 1 = 3\)
-...</p>
+使用 5 元： \(f(10)=f(5) &#43; 1\)
+\(f(5)=1\) 使用 3 元： \(f(10)=f(7) &#43; 1\)
+\(f(7)=f(4) &#43; 1 = 2 &#43; 1 = 3\) \(f(4)= 1 &#43; 1\) 若优先使用 3 元硬币 \(cost = f(12) &#43; 1 = 4 &#43; 1 = 5\)
+\(f(12)=f(7) &#43; 1\) – 上面已经算出 \(f(7)=3\) 若优先使用 1 元硬币 \(cost = f(14) &#43; 1\)
+\(f(14)=f(13)&#43;1\) \(f(13)=f(12) &#43; 1 = 4 &#43; 5\) (上面已经算出 \(f(12)=4\)） ...</p>
   </div>
   <footer class="entry-footer">
 
@@ -387,7 +400,7 @@ $ echo &#39;117.51.146.119 v.linuxzen.com&#39; | sudo tee -a /etc/hosts HK V2Ray
     <p> tags: Over the Wall,Network xinetd 代理 SMTP 和 IMAP 通过 xinetd 代理 SMTP 和 IMAP 实现 gmail 翻墙。
 配置服务端
 service imap { type = UNLISTED port = 993 bind = 0.0.0.0 socket_type = stream wait = no user = nobody redirect = imap.gmail.com 993 per_source = UNLIMITED cps = 100 2 } service smtp-465 { type = UNLISTED port = 465 bind = 0.0.0.0 socket_type = stream wait = no user = nobody redirect = smtp.gmail.com 465 per_source = UNLIMITED cps = 100 2 } service smtp-587 { type = UNLISTED port = 587 bind = 0.0.0.0 socket_type = stream wait = no user = nobody redirect = smtp.gmail.com 587 per_source = UNLIMITED cps = 100 2 } 本机修改 hosts
-...</p>
+echo &#39;45.115.36.35 smtp.gmail.com&#39; | sudo tee -a /etc/hosts echo &#39;45.115.36.35 imap.gmail.com&#39; | sudo tee -a /etc/hosts ...</p>
   </div>
   <footer class="entry-footer">
 
@@ -909,7 +922,7 @@ fn do(f: fn(i32) -&gt; i32, arg: i32) -&gt; i32 { f(arg) &#43; f(arg) } </p>
     </main>
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
+        <span>&copy; 2027 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
 
     
     

@@ -142,7 +142,7 @@ codesign --entitlements gdb-entitlement.xml -fs code-sign-cert $(which gdb) See 
   "keywords": [
     
   ],
-  "articleBody": " tags: GDB,macOS macOS 下通过 GDB 调试程序会出现：\nUnable to find Mach task port for process-id 1375: (os/kern) failure (0x5). (please check gdb is codesigned - see taskgated(8)) 需要通过 Keychain Access Application 创建证书： code-sign-cert\n需要对 gdb 进行签名，首先创建 gdb-entitlement.xml ：\n\u003c?xml version=\"1.0\" encoding=\"UTF-8\"?\u003e \u003c!DOCTYPE plist PUBLIC \"-//Apple//DTD PLIST 1.0//EN\" \"http://www.apple.com/DTDs/PropertyList-1.0.dtd\"\u003e ",
+  "articleBody": " tags: GDB,macOS macOS 下通过 GDB 调试程序会出现：\nUnable to find Mach task port for process-id 1375: (os/kern) failure (0x5). (please check gdb is codesigned - see taskgated(8)) 需要通过 Keychain Access Application 创建证书： code-sign-cert\n需要对 gdb 进行签名，首先创建 gdb-entitlement.xml ：\nversion=\"1.0\"\u003e com.apple.security.cs.debugger 运行签名\ncodesign --entitlements gdb-entitlement.xml -fs code-sign-cert $(which gdb) See also: PermissionsDarwin。\n",
   "wordCount" : "64",
   "inLanguage": "en",
   "datePublished": "2021-07-26T18:10:00+08:00",
@@ -2010,7 +2010,7 @@ codesign --entitlements gdb-entitlement.xml -fs code-sign-cert $(which gdb) See 
     </main>
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
+        <span>&copy; 2027 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
 
     
     

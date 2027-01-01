@@ -1976,7 +1976,14 @@ The beacon chain receives state information from shards and makes it available f
               <p> tags: Ethereum,Proof-of-stake source: https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/#how-does-pos-work When you submit a transaction on a shard, a validator will be responsible for adding your transaction to a shard block. Validators are algorithmically chosen by Ethereum: The Beacon Chain to propose new blocks.
 Attestation
 If a validator isn’t chosen to propose a new shard block, they’ll have to attest to another validator’s proposal and confirm that everything looks as it should. It’s the attestation that is recorded in the beacon chain rather than the transaction itself.
-...</p>
+At least 128 validators are required to attest to each shard block – this is known as a “committee.” The committee has a time-frame in which to propose and validate a shard block. This is known as a “slot.” Only one valid block is created per slot, and there are 32 slots in an “epoch.” After each epoch, the committee is disbanded and reformed with different, random participants. This helps keep shards safe from committees of bad actors.
+Crosslinks
+Once a new shard block proposal has enough attestations, a “crosslink” is created which confirms the inclusion of the block and your transaction in the beacon chain.
+Once there’s a crosslink, the validator who proposed the block gets their reward.
+Finality
+In distributed networks, a transaction has “finality” when it’s part of a block that can’t change.
+To do this in proof-of-stake, Casper, a finality protocol, gets validators to agree on the state of a block at certain checkpoints. So long as 2/3 of the validators agree, the block is finalised. Validators will lose their entire stake if they try and revert this later on via a 51% attack.
+</p>
             </div>
             <footer class="entry-footer">
 
@@ -1993,7 +2000,7 @@ If a validator isn’t chosen to propose a new shard block, they’ll have to at
     </main>
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
+        <span>&copy; 2027 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
 
     
     

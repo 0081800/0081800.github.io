@@ -2014,7 +2014,7 @@ const msg = `0x${Buffer.from(exampleMessage, &#39;utf8&#39;).toString(&#39;hex&#
 keyringController.signPersonalMessage(cleanMsgParams) 2 , 3
 3 types of keyring:4
 SimpleKeyring.signPersonalMessage HdKeyring.signPersonalMessage HdKeyringAptos.signPersonalMessage utils.signedMessage.generateSignedMessage5
-...</p>
+starcoin.js implementing generatedSignedMessage6 ...</p>
             </div>
             <footer class="entry-footer">
 
@@ -2047,6 +2047,9 @@ Distinct from other programming language, objects are stored in memory, resource
               <p> tags: Starcoin Web3 StarTrek,Move When I start learning Move and looking at the stdlib starcoin-framework and starcoin-framework-commons. Then I realized there are must some magic during the block execution in runtime. To roll the world, the runtime should provide some built in types and call some function in the stdlib.
 How does StarcoinVM Validate Transactions? As a miner, it’s responsible for executing block, it follows:
 Received some transactions from P2P network: EventHandler of PeerTransactionsMessage.
+Import transactions into transactions pool as pending transactions: txpool::pool::queue::TransactionQueue::import
+During importing, it’ll verify those transactions by calling verify_transaction.
+Retrieve pending transactions and put it into the a block prepare to execute.
 ...</p>
             </div>
             <footer class="entry-footer">
@@ -2157,7 +2160,11 @@ Peer-to-peer network Peers or nodes communicate with oen another directly, it’
 libp2p Solved Transport abstract data transmission and receipt to adapte many protocols, include the future protocols.
 Identity use public key cryptography as the basis of peer identity， with this:
 It gives each peer a globally unique “name”, in the form of a PeerId. PeerId allows anyone to retreve the public key for the identified peer, which enables secure communication between peers. Security libp2p supports “upgrading” a connection provided by a transport into a securely encrypted channel. Currently support;
-...</p>
+TLS 1.3 Noise Peer Routing: Distributed Hash Table(DHT)
+Two key pieces:
+PeerId The way to locate them on the network to open a connection. Content Discovery content routing interface by using DHT.
+Messaging / PubSub
+</p>
             </div>
             <footer class="entry-footer">
 
@@ -2393,7 +2400,7 @@ cargo build Wait? You haven’t install Rust yet? Please refer to Getting starte
     </main>
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
+        <span>&copy; 2027 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
 
     
     

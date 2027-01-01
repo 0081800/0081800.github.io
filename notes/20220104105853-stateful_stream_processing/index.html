@@ -21,7 +21,8 @@ This means that how one event is handled can depend on the accumulated effect of
 
 How the stateful streaming processing works on  a distributed cluster?
 
-The set of parallel instances of a stateful operator is effectively a sharded key-value store. Each parallel instance is responsible for handling events for a specific group of keys, and the state for those keys is kept locally.">
+The set of parallel instances of a stateful operator is effectively a sharded key-value store. Each parallel instance is responsible for handling events for a specific group of keys, and the state for those keys is kept locally.
+">
 <meta name="author" content="Gray King">
 <link rel="canonical" href="https://notes.0081800.xyz/notes/20220104105853-stateful_stream_processing/">
 <link crossorigin="anonymous" href="/assets/css/stylesheet.cd9298b33628769aa1bc1acebbbfd7aa11ce81dfe03484d479e1907760249a1d.css" integrity="sha256-zZKYszYodpqhvBrOu7/XqhHOgd/gNITUeeGQd2Akmh0=" rel="preload stylesheet" as="style">
@@ -2043,7 +2044,7 @@ Overhead Accesses and updates involve serialization and deserialization.
 Java heap-based state backend Keeps its working state in memory, on the Java heap.
 Risk Large amount state will cause OOM.
 Conclusion Both of these state backends are able to do asynchronous snapshotting, meaning that they can take a snapshot without impeding the ongoing stream processing.
-...</p>
+</p>
             </div>
             <footer class="entry-footer">
 
@@ -2088,7 +2089,7 @@ Conclusion Both of these state backends are able to do asynchronous snapshotting
     </main>
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
+        <span>&copy; 2027 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
 
     
     

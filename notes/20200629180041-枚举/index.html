@@ -59,7 +59,20 @@ let m = Message::Write(String::from(&#34;hello&#34;));
 m.call();
 
 
-Option">
+Option
+enum Option&lt;T&gt; {
+	Some(T),
+	None,
+}
+由于 Option 很重要，所以已经在 prelude 包含，也就是说无需使用 Option:: 前缀就可以直接使用 Some 和 None
+let some_number = Some(5);
+let some_number: Option&lt;i32&gt; = Some(5);
+let some_number: Option&lt;i32&gt; = Option&lt;i32&gt;::Some(5);
+
+let some_number: Option&lt;i32&gt; = None;
+let some_number: Option&lt;i32&gt; = Option::None;
+
+">
 <meta name="author" content="Gray King">
 <link rel="canonical" href="https://notes.0081800.xyz/notes/20200629180041-%E6%9E%9A%E4%B8%BE/">
 <link crossorigin="anonymous" href="/assets/css/stylesheet.cd9298b33628769aa1bc1acebbbfd7aa11ce81dfe03484d479e1907760249a1d.css" integrity="sha256-zZKYszYodpqhvBrOu7/XqhHOgd/gNITUeeGQd2Akmh0=" rel="preload stylesheet" as="style">
@@ -122,7 +135,9 @@ Option">
   <meta property="og:description" content="多种类型的集合体，一个类型的变量可以存储多种类型的值，枚举的每一项都是该枚举类型的变体：
 enum IpAddrKind { V4, V6, } fn main() { route(IpAddrKind::V4); route(IpAddrkind::V6); } fn route(kind: IpAddrKind) { // ... } 枚举的每一个变体都可以直接包含数据，并且每一个变体可以包含不同的数据类型和不同的数量，甚至可以直接放结构体（也可以是匿名的）。
 struct Ipv4Addr { // --snip-- } enum IpAddr { V4(Ipv4Addr), V6(String), } let home = IpAddr::V4(127, 0, 0, 1); let loopback = IpAddr::V6(String::from(&#34;::1&#34;)); struct Message { Quit, Move{ x: i32, y: i32 }, // anonymous struct Write(String), ChangeColor(i32, i32, i32), // three i32 values } 枚举也可以通过 impl 实现方法
-impl Message { fn call(&amp;self) { match self { // ... } } } let m = Message::Write(String::from(&#34;hello&#34;)); m.call(); Option">
+impl Message { fn call(&amp;self) { match self { // ... } } } let m = Message::Write(String::from(&#34;hello&#34;)); m.call(); Option
+enum Option&lt;T&gt; { Some(T), None, } 由于 Option 很重要，所以已经在 prelude 包含，也就是说无需使用 Option:: 前缀就可以直接使用 Some 和 None
+let some_number = Some(5); let some_number: Option&lt;i32&gt; = Some(5); let some_number: Option&lt;i32&gt; = Option&lt;i32&gt;::Some(5); let some_number: Option&lt;i32&gt; = None; let some_number: Option&lt;i32&gt; = Option::None;">
   <meta property="og:locale" content="zh_cn">
   <meta property="og:type" content="article">
     <meta property="article:section" content="notes">
@@ -134,7 +149,9 @@ impl Message { fn call(&amp;self) { match self { // ... } } } let m = Message::W
   <meta name="twitter:description" content="多种类型的集合体，一个类型的变量可以存储多种类型的值，枚举的每一项都是该枚举类型的变体：
 enum IpAddrKind { V4, V6, } fn main() { route(IpAddrKind::V4); route(IpAddrkind::V6); } fn route(kind: IpAddrKind) { // ... } 枚举的每一个变体都可以直接包含数据，并且每一个变体可以包含不同的数据类型和不同的数量，甚至可以直接放结构体（也可以是匿名的）。
 struct Ipv4Addr { // --snip-- } enum IpAddr { V4(Ipv4Addr), V6(String), } let home = IpAddr::V4(127, 0, 0, 1); let loopback = IpAddr::V6(String::from(&#34;::1&#34;)); struct Message { Quit, Move{ x: i32, y: i32 }, // anonymous struct Write(String), ChangeColor(i32, i32, i32), // three i32 values } 枚举也可以通过 impl 实现方法
-impl Message { fn call(&amp;self) { match self { // ... } } } let m = Message::Write(String::from(&#34;hello&#34;)); m.call(); Option">
+impl Message { fn call(&amp;self) { match self { // ... } } } let m = Message::Write(String::from(&#34;hello&#34;)); m.call(); Option
+enum Option&lt;T&gt; { Some(T), None, } 由于 Option 很重要，所以已经在 prelude 包含，也就是说无需使用 Option:: 前缀就可以直接使用 Some 和 None
+let some_number = Some(5); let some_number: Option&lt;i32&gt; = Some(5); let some_number: Option&lt;i32&gt; = Option&lt;i32&gt;::Some(5); let some_number: Option&lt;i32&gt; = None; let some_number: Option&lt;i32&gt; = Option::None;">
 
 
 <script type="application/ld+json">
@@ -163,7 +180,7 @@ impl Message { fn call(&amp;self) { match self { // ... } } } let m = Message::W
   "@type": "BlogPosting",
   "headline": "枚举",
   "name": "枚举",
-  "description": " 多种类型的集合体，一个类型的变量可以存储多种类型的值，枚举的每一项都是该枚举类型的变体：\nenum IpAddrKind { V4, V6, } fn main() { route(IpAddrKind::V4); route(IpAddrkind::V6); } fn route(kind: IpAddrKind) { // ... } 枚举的每一个变体都可以直接包含数据，并且每一个变体可以包含不同的数据类型和不同的数量，甚至可以直接放结构体（也可以是匿名的）。\nstruct Ipv4Addr { // --snip-- } enum IpAddr { V4(Ipv4Addr), V6(String), } let home = IpAddr::V4(127, 0, 0, 1); let loopback = IpAddr::V6(String::from(\u0026#34;::1\u0026#34;)); struct Message { Quit, Move{ x: i32, y: i32 }, // anonymous struct Write(String), ChangeColor(i32, i32, i32), // three i32 values } 枚举也可以通过 impl 实现方法\nimpl Message { fn call(\u0026amp;self) { match self { // ... } } } let m = Message::Write(String::from(\u0026#34;hello\u0026#34;)); m.call(); Option\n",
+  "description": " 多种类型的集合体，一个类型的变量可以存储多种类型的值，枚举的每一项都是该枚举类型的变体：\nenum IpAddrKind { V4, V6, } fn main() { route(IpAddrKind::V4); route(IpAddrkind::V6); } fn route(kind: IpAddrKind) { // ... } 枚举的每一个变体都可以直接包含数据，并且每一个变体可以包含不同的数据类型和不同的数量，甚至可以直接放结构体（也可以是匿名的）。\nstruct Ipv4Addr { // --snip-- } enum IpAddr { V4(Ipv4Addr), V6(String), } let home = IpAddr::V4(127, 0, 0, 1); let loopback = IpAddr::V6(String::from(\u0026#34;::1\u0026#34;)); struct Message { Quit, Move{ x: i32, y: i32 }, // anonymous struct Write(String), ChangeColor(i32, i32, i32), // three i32 values } 枚举也可以通过 impl 实现方法\nimpl Message { fn call(\u0026amp;self) { match self { // ... } } } let m = Message::Write(String::from(\u0026#34;hello\u0026#34;)); m.call(); Option\nenum Option\u0026lt;T\u0026gt; { Some(T), None, } 由于 Option 很重要，所以已经在 prelude 包含，也就是说无需使用 Option:: 前缀就可以直接使用 Some 和 None\nlet some_number = Some(5); let some_number: Option\u0026lt;i32\u0026gt; = Some(5); let some_number: Option\u0026lt;i32\u0026gt; = Option\u0026lt;i32\u0026gt;::Some(5); let some_number: Option\u0026lt;i32\u0026gt; = None; let some_number: Option\u0026lt;i32\u0026gt; = Option::None; ",
   "keywords": [
     
   ],
@@ -2115,7 +2132,7 @@ fn do(f: fn(i32) -&gt; i32, arg: i32) -&gt; i32 { f(arg) &#43; f(arg) } </p>
     </main>
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
+        <span>&copy; 2027 <a href="https://notes.0081800.xyz/">Taking Smart Notes With Org-mode</a></span> · 
 
     
     
